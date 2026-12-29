@@ -1,0 +1,16 @@
+test,within_5_min_percent_food_waste,within_10_min_percent_food_waste,within_10_min_percent_paper_plastics_metals,within_10_min_percent_electrical_items,within_10_min_percent_glass,within_10_min_percent_clothes
+Main result,56.4,80.2,98.2,89.0,87.2,56.4
+Lift line at 18 m,56.5,80.2,98.2,89.0,87.2,56.4
+Lift line at 30 m,56.3,80.2,98.2,89.0,87.2,56.4
+Weight of stairs 1,56.6,80.2,98.3,89.1,87.4,56.5
+Weight of stairs 4,56.2,80.1,98.2,88.9,87.1,56.3
+Lift wait 20 s,58.6,81.0,98.3,89.4,87.7,57.4
+Lift wait 60 s,54.1,79.2,98.1,88.7,86.6,55.3
+Lift speed 2 m/s,58.8,81.4,98.3,89.5,87.8,57.6
+Tobler's walking function,59.1,82.7,98.5,90.2,89.2,59.5
+Mobile spots included,56.5,80.2,98.4,91.5,93.2,57.2
+Estate points linked by name only,56.4,80.1,98.0,88.5,86.7,56.2
+Public estate bins for own residents only,51.6,66.9,98.2,89.0,87.2,56.4
+Trip inside the building left out,65.2,84.1,98.5,90.6,89.6,60.7
+Heights in the network left out,57.6,81.4,98.4,89.9,88.1,58.1
+Both left out,66.8,84.9,98.7,91.4,90.2,62.5

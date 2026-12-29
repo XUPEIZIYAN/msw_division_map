@@ -116,8 +116,8 @@ def address(row):
     a, b = latin(row.address_en if isinstance(row.address_en, str) else ''), latin(row.address2_e if isinstance(row.address2_e, str) else '')
     return ', '.join(x.strip(' ,-') for x in (a, b) if x.strip(' ,-') and not (x is b and b in a)) or 'No address in English'
 P['addr'] = [address(p) for p in P.itertuples()]
-UP = P.iloc[[k for k, _ in order_]]; UP = pd.DataFrame(dict(rank=range(1, 401), id=UP.id.values, address=UP.addr.values, type=UP.rp_type.astype(int).map(TYPE).values,
-    users=np.where(UP.access == 1, 'Everyone', 'Residents only'), district=UP.dc_class.map(DCN).values, lon=UP.lgt.values, lat=UP.lat.values,
+UP = P.iloc[[k for k, _ in order_]]; ulo, ula = Transformer.from_crs(2326, 4326, always_xy=True).transform(UP.hk_x.values, UP.hk_y.values); UP = pd.DataFrame(dict(rank=range(1, 401), id=UP.id.values, address=UP.addr.values, type=UP.rp_type.astype(int).map(TYPE).values,
+    users=np.where(UP.access == 1, 'Everyone', 'Residents only'), district=UP.dc_class.map(DCN).values, lon=np.round(ulo, 6), lat=np.round(ula, 6),
     added_t_per_day=np.round([g for _, g in order_], 3), cumulative_t_per_day=np.cumsum([g for _, g in order_]).round(1)))
 UP.to_csv(os.path.join(HERE, 'priority_points_400.csv'), index=False)
 t100 = [k for k, _ in order_[:100]]; print('First 100 points: refuse collection points', rcp[t100].sum(), 'residents only', (acs[t100] == 2).sum(), '(paper: 17, 19)')

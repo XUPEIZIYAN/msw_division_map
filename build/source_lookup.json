@@ -17,7 +17,16 @@
   "composition": "\u975e\u4f4f\u6237\u4e0e\u5206\u7c7b\u578b\u5783\u573e/\u7c7b\u578b\u6bd4\u4f8b.csv",
   "sensitivity": "\u56de\u6536\u53ef\u8fbe\u6027\u5206\u6790/\u654f\u611f\u6027.csv",
   "area_gaps": "\u56de\u6536\u53ef\u8fbe\u6027\u5206\u6790/\u7247\u533a\u7f3a\u53e3.csv",
-  "record_cover": "\u56de\u6536\u53ef\u8fbe\u6027\u5206\u6790/\u5c4b\u82d1\u56de\u6536\u8bb0\u5f55/\u5c45\u6c11\u8986\u76d6\u7387.csv"
+  "record_cover": "\u56de\u6536\u53ef\u8fbe\u6027\u5206\u6790/\u5c4b\u82d1\u56de\u6536\u8bb0\u5f55/\u5c45\u6c11\u8986\u76d6\u7387.csv",
+  "district_waste_by_year": "\u975e\u4f4f\u6237\u4e0e\u5206\u7c7b\u578b\u5783\u573e/\u8f93\u5165\u6570\u636e\u6574\u7406/\u73af\u4fdd\u7f7218\u533a\u5e9f\u7269_\u6309\u5e74_\u5428\u6bcf\u65e5.csv",
+  "islands_waste_by_year": "\u975e\u4f4f\u6237\u4e0e\u5206\u7c7b\u578b\u5783\u573e/\u8f93\u5165\u6570\u636e\u6574\u7406/\u73af\u4fdd\u7f72\u79bb\u5c9b\u5206\u9879_\u6309\u5e74_\u5428\u6bcf\u65e5.csv",
+  "employment": "\u975e\u4f4f\u6237\u4e0e\u5206\u7c7b\u578b\u5783\u573e/\u8f93\u5165\u6570\u636e\u6574\u7406/\u4ece\u4e1a\u4eba\u6570_\u884c\u4e1a_18\u533a_2010\u8d77.csv",
+  "census_2016": "16\u5e7418\u533a\u5783\u573e.csv",
+  "census_2021": "21\u5e7418\u533a\u5783\u573e.csv",
+  "students": "\u539f\u59cb\u6570\u636e/\u5b66\u6821\u5b66\u751f\u4eba\u6570/Table 925-92026_sc.csv",
+  "restaurants": "\u539f\u59cb\u6570\u636e/\u98df\u8086\u724c\u7167.csv",
+  "floor_space": "\u539f\u59cb\u6570\u636e/\u79c1\u4eba\u5546\u4e1a\u5199\u5b57\u697c\u5b58\u91cf/Com_Stock_Completions_and_Vacancy_by_District_Eng.csv",
+  "regression": "\u56de\u6536\u53ef\u8fbe\u6027\u5206\u6790/\u5c4b\u82d1\u56de\u6536\u8bb0\u5f55/\u56de\u5f52\u7ed3\u679c.csv"
  },
  "area_gap_columns": {
   "area": "HMA_chi",
@@ -206,5 +215,44 @@
   "\u9ec3\u5927\u4ed9": "Wong Tai Sin",
   "\u9f8d\u576a": "Lung Ping",
   "\u9f8d\u9f13\u7058": "Lung Kwu Tan"
+ },
+ "ma_wan": "\u99ac\u7063",
+ "industries": {
+  "retail": "47 \u96f6\u552e\u696d",
+  "accommodation": "55 \u4f4f\u5bbf\u670d\u52d9",
+  "food_service": "56 \u9910\u98f2\u670d\u52d9",
+  "other_personal_services": "96 \u5176\u4ed6\u500b\u4eba\u670d\u52d9"
+ },
+ "student_table": {
+  "both_sexes": "\u7537\u5973\u5408\u8ba1",
+  "all_grades": "\u6240\u6709\u7ea7\u522b",
+  "districts": {
+   "A": "\u4e2d\u897f\u533a",
+   "B": "\u6e7e\u4ed4",
+   "C": "\u4e1c\u533a",
+   "D": "\u5357\u533a",
+   "E": "\u6cb9\u5c16\u65fa",
+   "F": "\u6df1\u6c34\u57d7",
+   "G": "\u4e5d\u9f99\u57ce",
+   "H": "\u9ec4\u5927\u4ed9",
+   "J": "\u89c2\u5858",
+   "S": "\u8475\u9752",
+   "K": "\u8343\u6e7e",
+   "L": "\u5c6f\u95e8",
+   "M": "\u5143\u6717",
+   "N": "\u5317\u533a",
+   "P": "\u5927\u57d4",
+   "R": "\u6c99\u7530",
+   "Q": "\u897f\u8d21",
+   "T": "\u79bb\u5c9b"
+  }
+ },
+ "area_columns": {
+  "area": "HMA_chi",
+  "district": "\u533a",
+  "residents": "\u4eba\u53e3",
+  "median": "{m}_\u4e2d\u4f4d\u5206",
+  "share_beyond": "{m}_\u8d8510\u5206\u4eba\u53e3%",
+  "tonnes_beyond": "{m}_\u8d8510\u5206\u5428\u6bcf\u65e5"
  }
 }

@@ -22,17 +22,24 @@ Open `index.html` in a current desktop browser. Nothing needs to be installed an
 | `data/points.js` | 8,807 recycling points |
 | `data/charts.js` | Values behind the charts |
 | `data/land.js` | District limits |
+| `dataset/` | Selected input data and building-level results as CSV files, described in [`dataset/README.md`](dataset/README.md) |
 | `build/build_data.py` | Script that writes the files in `data/` |
+| `build/export_dataset.py` | Script that writes the files in `dataset/` |
 | `build/source_lookup.json` | Original names of source files, columns and places, with English keys |
 | `build/priority_points_400.csv` | The first 400 existing points ranked for upgrading |
 | `vendor/` | MapLibre GL JS 5.24.2 with its licence |
+
+## Data for reuse
+
+The folder `dataset/` holds the data in a form that can be opened in a spreadsheet, statistical software or GIS: district waste and activity data, census building groups, recycling points, and the results for 148,786 buildings, 173 housing market areas and 18 districts. The page itself does not read these files.
 
 ## Rebuilding the data
 
     pip install numpy pandas scipy shapely pyproj
     python3 build/build_data.py <results_folder> <DCCA_2019.geojson> <manuscript.tex>
+    python3 build/export_dataset.py <results_folder> <manuscript.tex>
 
-`<results_folder>` holds the building-level results of the study, which are not part of this repository. The script reads them without changing them. At the end it prints its results next to Table B.11, followed by the six neighbourhoods and the rows of Table B.12.
+`<results_folder>` holds the full working files of the study. Only the selection in `dataset/` is part of this repository. The scripts read the working files without changing them. At the end `build_data.py` prints its results next to Table B.11, followed by the six neighbourhoods and the rows of Table B.12.
 
 The source files carry Chinese names because the original government data do. These names are kept in `source_lookup.json` as Unicode escapes and must match the files exactly.
 

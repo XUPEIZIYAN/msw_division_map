@@ -1,0 +1,13 @@
+waste_type,domestic_waste_t_per_day,share_percent,household_waste_t_per_day
+Food waste,2342,33.5,1760.8
+"Other plastics (bags, tableware and others)",1214,17.36,912.7
+Others,1177,16.83,884.9
+"Other paper, including laminated packaging",845,12.09,635.3
+"Recyclable paper (cardboard, newspaper, office paper)",476,6.81,357.9
+Textiles,252,3.6,189.5
+Yard waste,167,2.39,125.6
+Glass,129,1.84,97.0
+Plastic bottles,127,1.82,95.5
+Metals,120,1.72,90.2
+Household hazardous waste,92,1.32,69.2
+Wood,51,0.73,38.3

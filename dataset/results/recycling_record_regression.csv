@@ -1,0 +1,33 @@
+model,variable,ratio,low_95,high_95,p_value,estates,estates_with_published_amount,management_companies
+Main,One more minute to a point,0.8956,0.6827,1.1749,0.426,690,101,122
+Main,Log of median household income,2.524,1.7525,3.6351,0.0,690,101,122
+Main,10 percentage points more residents aged 65 and over,1.4179,1.0622,1.8927,0.0178,690,101,122
+Main,Public rental housing,1.8044,0.9013,3.6124,0.0956,690,101,122
+Main,Subsidised sale housing,0.5512,0.2907,1.045,0.068,690,101,122
+Main,TPS estates,0.2234,0.0344,1.4494,0.1162,690,101,122
+Main,Log of residents,1.1094,0.8821,1.3954,0.3748,690,101,122
+Only walking time,One more minute to a point,0.997,0.8354,1.1898,0.9733,690,101,122
++ building age,One more minute to a point,0.9279,0.729,1.1812,0.5436,690,101,122
++ building age,Log of median household income,2.2786,1.629,3.1873,0.0,690,101,122
++ building age,10 percentage points more residents aged 65 and over,1.233,0.9667,1.5727,0.0916,690,101,122
++ building age,Public rental housing,1.657,0.7343,3.7391,0.2239,690,101,122
+Without Whampoa Garden,One more minute to a point,1.0283,0.9054,1.1678,0.6677,680,91,121
+Without Whampoa Garden,Log of median household income,2.2949,1.6613,3.17,0.0,680,91,121
+Without Whampoa Garden,10 percentage points more residents aged 65 and over,1.2424,1.0189,1.5149,0.0319,680,91,121
+Without Whampoa Garden,Public rental housing,2.5262,1.5088,4.2297,0.0004,680,91,121
+Known income only,One more minute to a point,0.8842,0.6489,1.2048,0.4355,518,80,94
+Known income only,Log of median household income,2.3359,1.2835,4.2511,0.0055,518,80,94
+Known income only,10 percentage points more residents aged 65 and over,1.587,1.1496,2.1908,0.005,518,80,94
+Known income only,Public rental housing,1.4513,0.6395,3.2936,0.3731,518,80,94
+Buildings with lifts,One more minute to a point,0.8761,0.6618,1.1597,0.3551,675,98,122
+Buildings with lifts,Log of median household income,2.5565,1.7501,3.7343,0.0,675,98,122
+Buildings with lifts,10 percentage points more residents aged 65 and over,1.4267,1.0624,1.9159,0.0182,675,98,122
+Buildings with lifts,Public rental housing,1.7651,0.8799,3.5408,0.1097,675,98,122
+Split,One more minute inside the building,0.4625,0.227,0.9422,0.0337,690,101,122
+Split,One more minute outside,0.9116,0.7278,1.1419,0.4207,690,101,122
+"Split, no Whampoa",One more minute inside the building,0.7059,0.5174,0.9631,0.028,680,91,121
+"Split, no Whampoa",One more minute outside,1.0267,0.91,1.1584,0.6684,680,91,121
+"Split, + building age",One more minute inside the building,0.5097,0.2482,1.0466,0.0664,690,101,122
+"Split, + building age",One more minute outside,0.9295,0.7489,1.1536,0.5068,690,101,122
+"Split, no Whampoa, + building age",One more minute inside the building,0.7789,0.5576,1.0879,0.1427,680,91,121
+"Split, no Whampoa, + building age",One more minute outside,1.0431,0.9304,1.1695,0.469,680,91,121

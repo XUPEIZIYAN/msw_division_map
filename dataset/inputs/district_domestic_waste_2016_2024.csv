@@ -1,0 +1,163 @@
+year,district_code,district,domestic_waste_t_per_day,domestic_waste_ma_wan_moved_t_per_day
+2016,A,Central and Western,336.0,336.0
+2016,B,Wan Chai,237.0,237.0
+2016,C,Eastern,442.0,442.0
+2016,D,Southern,234.0,234.0
+2016,E,Yau Tsim Mong,544.0,544.0
+2016,F,Sham Shui Po,382.0,382.0
+2016,G,Kowloon City,298.0,298.0
+2016,H,Wong Tai Sin,249.0,249.0
+2016,J,Kwun Tong,470.0,470.0
+2016,K,Tsuen Wan,277.0,288.0
+2016,L,Tuen Mun,397.0,397.0
+2016,M,Yuen Long,618.0,618.0
+2016,N,North,296.0,296.0
+2016,P,Tai Po,304.0,304.0
+2016,Q,Sai Kung,326.0,326.0
+2016,R,Sha Tin,441.0,441.0
+2016,S,Kwai Tsing,377.0,377.0
+2016,T,Islands,163.0,152.0
+2017,A,Central and Western,338.0,338.0
+2017,B,Wan Chai,232.0,232.0
+2017,C,Eastern,452.0,452.0
+2017,D,Southern,230.0,230.0
+2017,E,Yau Tsim Mong,538.0,538.0
+2017,F,Sham Shui Po,374.0,374.0
+2017,G,Kowloon City,310.0,310.0
+2017,H,Wong Tai Sin,282.0,282.0
+2017,J,Kwun Tong,469.0,469.0
+2017,K,Tsuen Wan,265.0,280.0
+2017,L,Tuen Mun,409.0,409.0
+2017,M,Yuen Long,620.0,620.0
+2017,N,North,311.0,311.0
+2017,P,Tai Po,301.0,301.0
+2017,Q,Sai Kung,326.0,326.0
+2017,R,Sha Tin,443.0,443.0
+2017,S,Kwai Tsing,356.0,356.0
+2017,T,Islands,148.0,133.0
+2018,A,Central and Western,332.0,332.0
+2018,B,Wan Chai,244.0,244.0
+2018,C,Eastern,478.0,478.0
+2018,D,Southern,226.0,226.0
+2018,E,Yau Tsim Mong,541.0,541.0
+2018,F,Sham Shui Po,395.0,395.0
+2018,G,Kowloon City,295.0,295.0
+2018,H,Wong Tai Sin,295.0,295.0
+2018,J,Kwun Tong,479.0,479.0
+2018,K,Tsuen Wan,263.0,276.0
+2018,L,Tuen Mun,453.0,453.0
+2018,M,Yuen Long,741.0,741.0
+2018,N,North,356.0,356.0
+2018,P,Tai Po,314.0,314.0
+2018,Q,Sai Kung,348.0,348.0
+2018,R,Sha Tin,467.0,467.0
+2018,S,Kwai Tsing,337.0,337.0
+2018,T,Islands,146.0,133.0
+2019,A,Central and Western,295.0,295.0
+2019,B,Wan Chai,217.0,217.0
+2019,C,Eastern,457.0,457.0
+2019,D,Southern,213.0,213.0
+2019,E,Yau Tsim Mong,544.0,544.0
+2019,F,Sham Shui Po,399.0,399.0
+2019,G,Kowloon City,300.0,300.0
+2019,H,Wong Tai Sin,297.0,297.0
+2019,J,Kwun Tong,501.0,501.0
+2019,K,Tsuen Wan,259.0,274.0
+2019,L,Tuen Mun,454.0,454.0
+2019,M,Yuen Long,685.0,685.0
+2019,N,North,338.0,338.0
+2019,P,Tai Po,309.0,309.0
+2019,Q,Sai Kung,334.0,334.0
+2019,R,Sha Tin,481.0,481.0
+2019,S,Kwai Tsing,320.0,320.0
+2019,T,Islands,152.0,137.0
+2020,A,Central and Western,271.0,271.0
+2020,B,Wan Chai,178.0,178.0
+2020,C,Eastern,459.0,459.0
+2020,D,Southern,223.0,223.0
+2020,E,Yau Tsim Mong,535.0,535.0
+2020,F,Sham Shui Po,421.0,421.0
+2020,G,Kowloon City,309.0,309.0
+2020,H,Wong Tai Sin,328.0,328.0
+2020,J,Kwun Tong,541.0,541.0
+2020,K,Tsuen Wan,244.0,273.0
+2020,L,Tuen Mun,507.0,507.0
+2020,M,Yuen Long,747.0,747.0
+2020,N,North,343.0,343.0
+2020,P,Tai Po,326.0,326.0
+2020,Q,Sai Kung,366.0,366.0
+2020,R,Sha Tin,516.0,516.0
+2020,S,Kwai Tsing,346.0,346.0
+2020,T,Islands,185.0,156.0
+2021,A,Central and Western,291.0,291.0
+2021,B,Wan Chai,201.0,201.0
+2021,C,Eastern,484.0,484.0
+2021,D,Southern,220.0,220.0
+2021,E,Yau Tsim Mong,564.0,564.0
+2021,F,Sham Shui Po,400.0,400.0
+2021,G,Kowloon City,324.0,324.0
+2021,H,Wong Tai Sin,310.0,310.0
+2021,J,Kwun Tong,508.0,508.0
+2021,K,Tsuen Wan,258.0,280.0
+2021,L,Tuen Mun,487.0,487.0
+2021,M,Yuen Long,776.0,776.0
+2021,N,North,382.0,382.0
+2021,P,Tai Po,340.0,340.0
+2021,Q,Sai Kung,370.0,370.0
+2021,R,Sha Tin,526.0,526.0
+2021,S,Kwai Tsing,361.0,361.0
+2021,T,Islands,191.0,169.0
+2022,A,Central and Western,305.0,305.0
+2022,B,Wan Chai,188.0,188.0
+2022,C,Eastern,483.0,483.0
+2022,D,Southern,209.0,209.0
+2022,E,Yau Tsim Mong,526.0,526.0
+2022,F,Sham Shui Po,403.0,403.0
+2022,G,Kowloon City,284.0,284.0
+2022,H,Wong Tai Sin,281.0,281.0
+2022,J,Kwun Tong,479.0,479.0
+2022,K,Tsuen Wan,250.0,267.0
+2022,L,Tuen Mun,516.0,516.0
+2022,M,Yuen Long,770.0,770.0
+2022,N,North,359.0,359.0
+2022,P,Tai Po,339.0,339.0
+2022,Q,Sai Kung,373.0,373.0
+2022,R,Sha Tin,500.0,500.0
+2022,S,Kwai Tsing,345.0,345.0
+2022,T,Islands,187.0,170.0
+2023,A,Central and Western,289.0,289.0
+2023,B,Wan Chai,223.0,223.0
+2023,C,Eastern,485.0,485.0
+2023,D,Southern,218.0,218.0
+2023,E,Yau Tsim Mong,543.0,543.0
+2023,F,Sham Shui Po,367.0,367.0
+2023,G,Kowloon City,282.0,282.0
+2023,H,Wong Tai Sin,292.0,292.0
+2023,J,Kwun Tong,498.0,498.0
+2023,K,Tsuen Wan,252.0,269.0
+2023,L,Tuen Mun,535.0,535.0
+2023,M,Yuen Long,730.0,730.0
+2023,N,North,392.0,392.0
+2023,P,Tai Po,299.0,299.0
+2023,Q,Sai Kung,346.0,346.0
+2023,R,Sha Tin,467.0,467.0
+2023,S,Kwai Tsing,326.0,326.0
+2023,T,Islands,187.0,170.0
+2024,A,Central and Western,305.0,305.0
+2024,B,Wan Chai,258.0,258.0
+2024,C,Eastern,551.0,551.0
+2024,D,Southern,190.0,190.0
+2024,E,Yau Tsim Mong,486.0,486.0
+2024,F,Sham Shui Po,372.0,372.0
+2024,G,Kowloon City,292.0,292.0
+2024,H,Wong Tai Sin,269.0,269.0
+2024,J,Kwun Tong,433.0,433.0
+2024,K,Tsuen Wan,232.0,250.0
+2024,L,Tuen Mun,453.0,453.0
+2024,M,Yuen Long,742.0,742.0
+2024,N,North,423.0,423.0
+2024,P,Tai Po,211.0,211.0
+2024,Q,Sai Kung,325.0,325.0
+2024,R,Sha Tin,434.0,434.0
+2024,S,Kwai Tsing,334.0,334.0
+2024,T,Islands,194.0,176.0

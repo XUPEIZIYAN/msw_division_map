@@ -1,0 +1,9 @@
+scenario,uncovered_food_waste_t_per_day,within_5_min_percent_all,within_10_min_percent_all,within_10_min_percent_tps,within_10_min_percent_other_public,within_10_min_percent_private,within_10_min_percent_village
+Present network,375.3,56.4,80.2,70.9,85.0,76.5,22.4
+One bin in each TPS block,346.5,61.4,82.0,100.0,85.0,76.5,22.4
+25 existing points,280.6,58.0,85.4,95.0,89.5,82.3,29.5
+50 existing points,227.7,59.4,88.3,97.3,93.9,85.5,37.7
+100 existing points,166.5,61.3,91.5,99.2,96.5,89.4,51.6
+200 existing points,101.3,63.7,94.9,100.0,99.0,93.1,71.3
+400 existing points,57.2,66.5,97.1,100.0,99.9,95.6,86.6
+TPS bins and 100 existing points,165.6,65.3,91.5,100.0,96.5,89.4,51.6
