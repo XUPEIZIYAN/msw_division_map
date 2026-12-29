@@ -1,4 +1,4 @@
-/* 小型 SVG 图表工具 */
+/* Small SVG chart helpers */
 (() => {
   'use strict';
   const M = window.MSW, NS = 'http://www.w3.org/2000/svg', V = M.V = {};
@@ -9,7 +9,7 @@
   function base(w, h, label) { const box = el('div', { class: 'chart' }), s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', `0 0 ${w} ${h}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', label || ''); box.append(s); const tip = el('div', { class: 'ctip' }); box.append(tip);
     const show = (e, html) => { tip.replaceChildren(...html.map((x, i) => i ? el('div', { text: x }) : el('b', { text: x }))); tip.classList.add('show'); const r = box.getBoundingClientRect(); let x = e.clientX - r.left + 12, y = e.clientY - r.top + 12; if (x + tip.offsetWidth > r.width) x = Math.max(0, x - tip.offsetWidth - 24); tip.style.transform = `translate(${x}px,${y}px)`; };
     return { box, s, show, hide: () => tip.classList.remove('show') }; }
-  /* 横条：rows [{name, parts:[{v,c,t}], label, ci:[a,b], tip:[...], on}] */
+  /* Bars: rows [{name, parts:[{v,c,t}], label, ci:[a,b], tip:[...], on}] */
   V.bars = (rows, o) => {
     const w = o.w || 560, rh = o.rh || 22, L = o.left || 120, R = o.right || 60, top = 4, ax = o.axis ? 20 : 2, h = top + rows.length * rh + ax, c = base(w, h, o.label), mx = o.max || Math.max(...rows.map(r => r.parts.reduce((a, p) => a + p.v, 0))), X = v => L + v / mx * (w - L - R);
     for (const t of o.axis || []) { sv(c.s, 'line', { x1: X(t), x2: X(t), y1: top, y2: h - ax, stroke: '#d3d8d2' }); sv(c.s, 'text', { x: X(t), y: h - 5, 'text-anchor': 'middle' }, V.f(t) + (o.axisUnit || '')); }
@@ -23,9 +23,9 @@
     });
     return c.box;
   };
-  /* 折线：series [{name,c,pts:[[x,y]],dash,end}] */
+  /* Lines: series [{name,c,pts:[[x,y]],dash,end}] */
   V.lines = (series, o) => {
-    const w = o.w || 560, h = o.h || 270, L = o.left || 40, R = o.right || 110, T = 10, Bm = 34, c = base(w, h, o.label), [x0, x1] = o.x, [y0, y1] = o.y, lg = o.log ? Math.log10 : v => v;
+    const w = o.w || 560, h = o.h || 270, L = o.left || 40, R = o.right || 138, T = 10, Bm = 34, c = base(w, h, o.label), [x0, x1] = o.x, [y0, y1] = o.y, lg = o.log ? Math.log10 : v => v;
     const X = v => L + (lg(v) - lg(x0)) / (lg(x1) - lg(x0)) * (w - L - R), Y = v => T + (y1 - v) / (y1 - y0) * (h - T - Bm);
     for (const t of o.yt) { sv(c.s, 'line', { x1: L, x2: w - R, y1: Y(t), y2: Y(t), stroke: '#dfe3dd' }); sv(c.s, 'text', { x: L - 6, y: Y(t) + 4, 'text-anchor': 'end' }, V.f(t) + (o.yu || '')); }
     for (const t of o.xt) sv(c.s, 'text', { x: X(t), y: h - 18, 'text-anchor': 'middle' }, o.xf ? o.xf(t) : V.f(t));
@@ -40,7 +40,7 @@
     hit.addEventListener('pointerleave', () => { c.hide(); cur.setAttribute('opacity', 0); });
     return c.box;
   };
-  /* 点与区间：rows [{name, dots:[{v,c}], ci, label, tip}] */
+  /* Dots and intervals: rows [{name, dots:[{v,c}], ci, label, tip}] */
   V.dots = (rows, o) => {
     const w = o.w || 560, rh = o.rh || 26, L = o.left || 150, R = o.right || 120, h = rows.length * rh + 30, c = base(w, h, o.label), lg = o.log ? Math.log : v => v, [a, b] = o.x, X = v => L + (lg(v) - lg(a)) / (lg(b) - lg(a)) * (w - L - R);
     for (const t of o.xt) { sv(c.s, 'line', { x1: X(t), x2: X(t), y1: 4, y2: h - 24, stroke: t === o.ref ? '#16211f' : '#dfe3dd' }); sv(c.s, 'text', { x: X(t), y: h - 8, 'text-anchor': 'middle' }, String(t) + (o.xu || '')); }
@@ -51,5 +51,5 @@
       const hit = sv(c.s, 'rect', { x: 0, y: y - rh / 2, width: w, height: rh, fill: 'transparent' }); if (r.tip) { hit.addEventListener('pointermove', e => c.show(e, r.tip)); hit.addEventListener('pointerleave', c.hide); } });
     return c.box;
   };
-  V.table = (head, rows) => el('details', null, el('summary', { text: '查看数据表' }), el('div', { class: 'tw' }, el('table', null, el('tr', null, head.map(h => el('th', { text: h }))), rows.map(r => el('tr', null, r.map(x => el('td', { text: x == null ? '' : typeof x === 'number' ? V.f(x, Number.isInteger(x) ? 0 : Math.abs(x) < 1 ? 3 : 1) : x })))))));
+  V.table = (head, rows) => el('details', null, el('summary', { text: 'Show data table' }), el('div', { class: 'tw' }, el('table', null, el('tr', null, head.map(h => el('th', { text: h }))), rows.map(r => el('tr', null, r.map(x => el('td', { text: x == null ? '' : typeof x === 'number' ? V.f(x, Number.isInteger(x) ? 0 : Math.abs(x) < 1 ? 3 : 1) : x })))))));
 })();

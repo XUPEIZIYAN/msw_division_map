@@ -1,11 +1,11 @@
-/* 数据读取：全部用 <script> 载入，所以双击 index.html 就能打开，不需要服务器。 */
+/* Data loading. All files are read with script tags, so index.html opens without a server. */
 window.MSW = window.MSW || {};
 (() => {
   'use strict';
   const M = window.MSW, bin = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
-  const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = () => { s.remove(); ok(); }; s.onerror = () => no(new Error('读不到 ' + src)); document.head.appendChild(s); });
-  M.MATS = [['dry', '纸、塑料、金属', '#1c5cab'], ['food', '厨余', '#eb6834'], ['glass', '玻璃', '#00a888'], ['cloth', '衣物', '#7a5cd6'], ['elec', '电器、电池', '#c99700']];
-  M.matName = Object.fromEntries(M.MATS.map(m => [m[0], m[1]])); M.matBit = { dry: 1, food: 2, glass: 4, cloth: 8, elec: 16 };
+  const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = () => { s.remove(); ok(); }; s.onerror = () => no(new Error('Could not read ' + src)); document.head.appendChild(s); });
+  M.MATS = [['dry', 'Paper, plastics, metals', '#1c5cab'], ['food', 'Food waste', '#eb6834'], ['glass', 'Glass', '#00a888'], ['cloth', 'Clothes', '#7a5cd6'], ['elec', 'Electrical items', '#c99700']];
+  M.matName = Object.fromEntries(M.MATS.map(m => [m[0], m[1]])); M.matLow = { dry: 'paper, plastics or metals', food: 'food waste', glass: 'glass', cloth: 'clothes', elec: 'electrical items' }; M.matBit = { dry: 1, food: 2, glass: 4, cloth: 8, elec: 16 };
   M.SHARE = { dry: .1035, food: .335, glass: .0184, cloth: .036, elec: .0132 };
   M.GCOL = ['#1c5cab', '#eb6834', '#00a888', '#7a5cd6', '#c99700'];
   M.load = async () => {
@@ -21,9 +21,9 @@ window.MSW = window.MSW || {};
     M.hmaDc = A.hma.map((_, h) => cnt[h] ? cnt[h].indexOf(Math.max(...cnt[h])) : -1);
   };
   M.time = (m, i) => { const v = M.B['t' + m][i]; return v === 65535 ? Infinity : v / 10; };
-  M.name = i => M.attrs.names[M.B.nm[i]] || M.attrs.bg[M.B.bg[i]].replace(/^\([^)]*\)\s*/, '') || (M.B.grp[i] === 4 ? '村屋' : '未命名楼栋');
+  M.name = i => M.attrs.names[M.B.nm[i]] || M.attrs.bg[M.B.bg[i]].replace(/^\((?:[^()]|\([^()]*\))*\)\s*/, '') || (M.B.grp[i] === 4 ? 'Village house' : 'Unnamed building');
   M.newly = (i, k, tps) => { const B = M.B; return B.tfood[i] > 100 && ((B.rk[i] > 0 && B.rk[i] <= k) || (tps && B.grp[i] === 1)); };
-  /* 轮廓：每区一个文件，第一次用到才载入 */
+  /* Building outlines: one file per district, loaded on first use */
   const cache = {};
   M.polys = d => cache[d] || (cache[d] = (async () => {
     const c = M.attrs.dc[d].c; await load('data/geom_' + c + '.js');
@@ -37,7 +37,7 @@ window.MSW = window.MSW || {};
     }
     return out;
   })());
-  /* 任一范围的汇总。sel: {dc, hma}；选了片区就按整个片区算，片区可以跨区 */
+  /* Totals for any area. sel: {dc, hma}. A housing market area is always taken whole, even across districts. */
   M.stats = (sel, mat, k, tps) => {
     const B = M.B, t = B['t' + mat], one = sel.dc >= 0 && !(sel.hma >= 0), a = one ? M.dcStart[sel.dc] : 0, z = one ? M.dcStart[sel.dc + 1] : B.n, H = new Float64Array(601), sh = M.SHARE[mat];
     const g = Array.from({ length: 5 }, () => ({ pop: 0, w5: 0, w10: 0, plan: 0, out: 0 })), o = { pop: 0, w: 0, n: 0, w5: 0, w10: 0, plan: 0, out: 0, outPlan: 0, g, hist: H };

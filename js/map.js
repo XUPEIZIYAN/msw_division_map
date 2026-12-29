@@ -1,4 +1,4 @@
-/* 地图：MapLibre 负责缩放、倾斜和立体拉伸；底图用地政总署瓦片；断网时只剩区界 */
+/* Map. MapLibre handles zoom, tilt and extrusion. The basemap uses Lands Department tiles; offline, only district limits are drawn. */
 (() => {
   'use strict';
   const M = window.MSW, K = M.K = {}, TIME = ['#184f95', '#3987e5', '#9ec5f4', '#f7aba4', '#e14c4a', '#902123'], SEQ = ['#cde2fb', '#86b6ef', '#3987e5', '#1c5cab', '#0d366b'], NONE = '#d6d9d3', TILE = 'https://mapapi.hkmapservice.gov.hk/gs/api/v1.0.0/xyz/';
@@ -23,7 +23,7 @@
   const fc = f => ({ type: 'FeatureCollection', features: f });
   const focus = () => S.hma >= 0 ? M.hmaDcs[S.hma] : S.dc >= 0 ? [S.dc] : [];
   const lid = d => 'b' + d, show = d => S.shape === 'bld' && (big || focus().includes(d)); let big = false;
-  /* 放大到 13 级以上换成立体楼栋。用显示开关而不用图层缩放范围：倾斜时远近瓦片级别不同，用范围会漏画 */
+  /* From zoom 13, dots give way to extruded buildings. Visibility is switched here and not by layer zoom range, because tiles of a tilted view have mixed zoom levels. */
   function level() { const b = map.getZoom() >= 13; if (b === big) return; big = b; vis(); }
   function vis() { const v = (l, on) => map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none'); for (const d of loaded) if (map.getLayer(lid(d))) v(lid(d), show(d)); v('dots', S.shape === 'bld' && !big); }
   async function addDc(d) {
@@ -38,7 +38,7 @@
     if (S.shape !== 'bld' || map.getZoom() < 12.7) return;
     const b = map.getBounds(); M.dcBox.forEach((q, d) => { if (q[0] < b.getEast() && q[2] > b.getWest() && q[1] < b.getNorth() && q[3] > b.getSouth()) addDc(d); });
   }
-  /* 六边形汇总：高 = 10 分钟外的量，色 = 10 分钟外的居民比例 */
+  /* Hexagon summary: height is waste beyond 10 minutes, colour is the share of residents beyond 10 minutes */
   const HR = 320, MX = 102900, MY = 110750, S3 = Math.sqrt(3);
   function hexes() {
     const B = M.B, t = B['t' + S.mat], sh = M.SHARE[S.mat], bins = new Map(), plan = S.metric === 'plan';
@@ -82,7 +82,7 @@
     return f.layer.id === 'hex' ? { kind: 'h', p: f.properties } : f.layer.id === 'pts' || f.layer.id === 'ups' ? { kind: 'p', id: f.properties.i } : { kind: 'b', id: f.id };
   }
   let last = 0; function hover(e) { const n = performance.now(); if (n - last < 40 || map.isMoving()) return; last = n; const f = top(e.point); map.getCanvas().style.cursor = f && f.kind === 'b' ? 'pointer' : ''; K.tip(f, e.point); }
-  /* 状态改变后统一刷新 */
+  /* Redraw after any change of state */
   K.paint = () => {
     const bld = S.shape === 'bld', on = (l, v) => map.setLayoutProperty(l, 'visibility', v ? 'visible' : 'none');
     for (const d of loaded) if (map.getLayer(lid(d))) { map.setPaintProperty(lid(d), 'fill-extrusion-color', colSel()); map.setFilter(lid(d), grpF()); }

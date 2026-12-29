@@ -1,15 +1,58 @@
-# 循环街区：香港住户垃圾与回收可达性地图
+# Household waste and walking access to recycling points in Hong Kong: interactive map
 
-双击 `index.html` 即可打开，不需要安装或启动服务器。底图来自地政总署地图服务，需要联网；楼栋、回收点和图表都在本地。
+This repository accompanies the paper *Household waste and three-dimensional walking access to recycling points at building level: accessibility and equity in Hong Kong*. It shows the building-level results on a map and the main figures as interactive charts.
 
-页面分两部分。“地图”显示 148,786 栋住宅楼，可以切换平面、2.5D 和三维，按步行时间、供需可达性、垃圾量、房屋类别或加点后的变化上色。“图表与结论”是论文主要结果的互动图。
+## Opening the map
 
-`data/` 是页面数据，`js/` 是代码，`vendor/` 是 MapLibre GL JS 5.24.2（BSD 许可）。数据更新后重新生成：
+Open `index.html` in a current desktop browser. Nothing needs to be installed and no server is required. The basemap is loaded from the Lands Department and needs an internet connection. All results are stored in the repository.
 
-    python3 build/build_data.py <人口数据处理文件夹> <DCCA_2019.geojson> <manuscript.tex>
+## What it shows
 
-脚本只读取输入，并在结尾打印各情景和六个街区的结果，可与论文表 B.11、B.12 核对。加点次序由脚本按论文 3.4 节的规则重算，不用「人口数据处理」里那份更正前的旧名单；更正后的名单写在 `build/优先加收厨余的400个现有点_更正.csv`。表 B.11 和 B.12 直接从 manuscript.tex 读取。`DCCA_2019.geojson` 可从 github.com/hkdce/dcca-boundaries 下载，只用来画区界。
+**Map.** The map holds 148,786 residential buildings with their outlines and heights, in 2D, 2.5D and 3D. Buildings can be coloured by walking time to the nearest point for five groups of materials, by the supply of points per tonne of waste, by household waste, by housing type, or by the change after existing points are upgraded to take food waste. Results can be read for all of Hong Kong, a district, a housing market area or a single building. The six neighbourhoods of Section 4.5 can be opened directly.
 
-`js/charts.js` 里有几组数字是从论文表格抄入的（表 1、B.9、B.10、B.13、B.14，以及六个街区的说明文字），论文改动后要同步。
+**Charts.** Eighteen charts follow the order of the results in the paper. Each one names the figure or table it corresponds to.
 
-公开这个仓库就等于公开楼栋级数据。论文的数据声明目前写的是“可向作者申请”。
+## Files
+
+| Path | Content |
+|---|---|
+| `index.html`, `css/`, `js/` | The page |
+| `data/attrs.js` | Attributes of each building, stored by column |
+| `data/geom_*.js` | Building outlines, one file per district |
+| `data/points.js` | 8,807 recycling points |
+| `data/charts.js` | Values behind the charts |
+| `data/land.js` | District limits |
+| `build/build_data.py` | Script that writes the files in `data/` |
+| `build/source_lookup.json` | Original names of source files, columns and places, with English keys |
+| `build/priority_points_400.csv` | The first 400 existing points ranked for upgrading |
+| `vendor/` | MapLibre GL JS 5.24.2 with its licence |
+
+## Rebuilding the data
+
+    pip install numpy pandas scipy shapely pyproj
+    python3 build/build_data.py <results_folder> <DCCA_2019.geojson> <manuscript.tex>
+
+`<results_folder>` holds the building-level results of the study, which are not part of this repository. The script reads them without changing them. At the end it prints its results next to Table B.11, followed by the six neighbourhoods and the rows of Table B.12.
+
+The source files carry Chinese names because the original government data do. These names are kept in `source_lookup.json` and must match the files exactly.
+
+Tables B.11 and B.12 are read from the manuscript. Values from Tables 1, B.9, B.10, B.13 and B.14 and the notes on the six neighbourhoods are typed into `js/charts.js` and need to be updated by hand if the paper changes.
+
+## Notes on the values
+
+- Residents and waste refer to 2021, recycling points to September 2025.
+- Household waste of single buildings is an estimate. No waste is weighed at this level.
+- The ranking of points was computed again for the map with the rules of Section 3.4. From 25 to 400 points, uncovered food waste differs from Table B.11 by no more than 0.2 t/day. The script keeps 2,723 candidate points for estate residents, against 2,716 in the paper; the 7 additional points do not change these results.
+- Public rental estates are identified by the names of census building groups. The map assigns 1.97 million residents to them, against 1.96 million in the paper, so shares for this group can differ by about one percentage point. The charts page shows the values of the paper in its tables.
+- Times are stored in steps of 0.1 minutes, rounded up. Medians on the map can be 0.1 minutes above those in the paper.
+- Buildings are drawn from a common level, without terrain or podiums.
+
+## Sources
+
+- Building outlines, three-dimensional pedestrian network, basemap: Lands Department, Hong Kong SAR Government
+- Population, income and building groups: 2021 Population Census, Census and Statistics Department
+- District waste statistics and recycling points: Environmental Protection Department
+- Year of completion of private buildings: Buildings Department
+- District limits: merged from the 2019 District Council constituency areas of the Electoral Affairs Commission, converted by github.com/hkdce/dcca-boundaries
+
+Map lines delineate study areas and do not necessarily depict accepted national boundaries.

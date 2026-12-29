@@ -1,0 +1,401 @@
+rank,id,address,type,users,district,lon,lat,added_t_per_day,cumulative_t_per_day
+1,6266,Siu Lek Yuen Road Playground (adjacent to Main Block),Recycling bins at public places,Everyone,Sha Tin,114.20444,22.388358,6.387,6.4
+2,5757,Quarry Bay Park (near Taikoo Shing) (Near Pavilion outside of Basketball Court),Recycling bins at public places,Everyone,Eastern,114.21654,22.28862,5.574,12.0
+3,6947,Fanling Hong Lok Park,Recycling bins at public places,Everyone,North,114.143484,22.491733,5.209,17.2
+4,6655,Tsuen King Circuit Sports Centre,Recycling bins at public places,Everyone,Tsuen Wan,114.1113,22.37756,5.056,22.2
+5,6978,Dragon Park,Recycling bins at public places,Everyone,Yuen Long,114.00646,22.46047,4.546,26.8
+6,4625,"GREEN@PO LAM - Shop G19, G/F, MCP Central, 8 Yan King Road, Tseung Kwan O",Recycling Stores,Everyone,Sai Kung,114.25813,22.32378,4.533,31.3
+7,2528,"Kornhill, 31-45 Hong Yue Street, Kornhill , Quarry Bay",Points of private estates and buildings,Residents only,Eastern,114.216486,22.282776,4.424,35.7
+8,7214,Ma Wo Road Garden,Recycling bins at public places,Everyone,Tai Po,114.16489,22.441742,4.384,40.1
+9,7005,Yeung Uk San Tsuen SOA,Recycling bins at public places,Everyone,Yuen Long,114.02574,22.44997,3.997,44.1
+10,6260,On Luk Street Park (adjacent to Block Q of Sunshine City),Recycling bins at public places,Everyone,Sha Tin,114.231687,22.422075,3.821,47.9
+11,7189,Ngau Pei Sha Street Playground,Recycling bins at public places,Everyone,Sha Tin,114.206029,22.382124,3.693,51.6
+12,1222,"The Hong Kong Federation of Youth Groups - Lohas Youth S.P.O.T - The Capitol, LOHAS Park, 1 LOHAS Park Road, Sai Kung, N.T.",Points of non-government organisations,Everyone,Sai Kung,114.271956,22.296092,3.645,55.3
+13,6958,Wai Ming Street Garden,Recycling bins at public places,Everyone,North,114.140033,22.486159,3.549,58.8
+14,2685,"Lei Tung Estate, 5 Lei Tung Estate Road",Points of private estates and buildings,Residents only,Southern,114.155692,22.241815,3.426,62.2
+15,1649,Telford Gardens,Points of private estates and buildings,Residents only,Kwun Tong,114.2119,22.325,3.396,65.6
+16,3009,Leung King Estate,Points of private estates and buildings,Residents only,Tuen Mun,113.962289,22.406334,3.323,69.0
+17,6130,Tsui Lam Sports Centre,Recycling bins at public places,Everyone,Sai Kung,114.249249,22.322191,3.213,72.2
+18,21,"Castle Peak Road Lam Tei Refuse Collection Point (TM-19) at Lam Tei Bus Stop, Castle Peak Road",Recycling bins at public places,Everyone,Tuen Mun,113.982521,22.418405,2.986,75.2
+19,5046,Hoi Fai Road Garden,Recycling bins at public places,Everyone,Yau Tsim Mong,114.15596,22.31686,2.984,78.1
+20,6158,"Tung Chung Man Tung Road Sports Centre, Lantau Island",Recycling bins at public places,Everyone,Islands,113.943959,22.2906,2.826,81.0
+21,273,RCP No. TP 99(A) at Shui Wai Car Park,Recycling bins at public places,Everyone,Tai Po,114.157388,22.453261,2.823,83.8
+22,5641,"Tsuen Wan Park, Wing Shun Street (Opposite to pay phone)",Recycling bins at public places,Everyone,Tsuen Wan,114.112258,22.367035,2.762,86.6
+23,159,Fanling Wai North RCP (N-31),Recycling bins at public places,Everyone,North,114.135695,22.498814,2.758,89.3
+24,27,Sun Fung Wai Refuse Collection Point (TM-30) at Sun Fung Wai,Recycling bins at public places,Everyone,Tuen Mun,113.988551,22.425447,2.745,92.1
+25,5982,"Long Ho Road (near Lamp-post BD0400), Tai Kei Ling",Recycling bins at public places,Everyone,Yuen Long,114.03223,22.43388,2.716,94.8
+26,6996,Tin Ho Road Playground,Recycling bins at public places,Everyone,Yuen Long,114.001186,22.450053,2.699,97.5
+27,2122,"Sun Tuen Mun Centre, 55-65 Lung Mun Road, Tuen Mun South",Points of private estates and buildings,Residents only,Tuen Mun,113.965039,22.38128,2.605,100.1
+28,5628,Yuen Long Park(Near 5-a-side Soccer Pitch),Recycling bins at public places,Everyone,Yuen Long,114.018498,22.440203,2.571,102.6
+29,51,"RCP at Nam Bin Wai (YL-213), Yuen Long",Recycling bins at public places,Everyone,Yuen Long,114.03407,22.44752,2.391,105.0
+30,6815,Tai Hang Drive Sitting-out Area,Recycling bins at public places,Everyone,Wan Chai,114.193361,22.27375,2.39,107.4
+31,5776,"Ma On Shan Promenade, Ning Tai Road, Ma On Shan (adjacent to Tai Chi Areas of Phase 3)",Recycling bins at public places,Everyone,Sha Tin,114.233776,22.427007,2.374,109.8
+32,46,Sik Kong Tsuen Public Toilet,Recycling bins at public places,Everyone,Yuen Long,113.993419,22.450057,2.356,112.2
+33,5787,Pak Shek Kok Promenade (Near Fast Food Kiosk),Recycling bins at public places,Everyone,Tai Po,114.20897,22.42983,2.345,114.5
+34,6059,Fu Shin Sports Centre (7/F Lobby),Recycling bins at public places,Everyone,Tai Po,114.17464,22.45363,2.332,116.8
+35,6495,Sham Shui Po Sports Ground (Nearby the entrance of Lai Chi Kok Road),Recycling bins at public places,Everyone,Sham Shui Po,114.151146,22.336069,2.302,119.1
+36,4728,San Hui Village,Recycling bins at public places,Everyone,Tuen Mun,113.979233,22.402139,2.153,121.3
+37,1670,"Ocean Shores, 88 O King Road, Tiu King Leng",Points of private estates and buildings,Residents only,Sai Kung,114.25309,22.30319,2.052,123.3
+38,4935,Wo Ping San Tsuen Road,Recycling bins at public places,Everyone,Yuen Long,113.996435,22.431227,2.038,125.4
+39,4223,Ohel Leah Synagogue - 70 ROBINSON ROAD MID-LEVEL HONG KONG,Recycling bins at public places,Everyone,Central and Western,114.148695,22.281771,2.008,127.4
+40,2136,"Chevalier Garden, 2 Hang Shun Street, Ma On Shan",Points of private estates and buildings,Residents only,Sha Tin,114.224252,22.404505,1.98,129.4
+41,7276,Whampoa Garden,Smart bins,Everyone,Kowloon City,114.188348,22.304639,1.891,131.3
+42,2519,"Kam Ying Court (Phase 1), 9 Kam Ying Road, Ma On Shan",Points of private estates and buildings,Residents only,Sha Tin,114.23793,22.423394,1.89,133.2
+43,6528,Hong Yue Street Sitting-out Area,Recycling bins at public places,Everyone,Eastern,114.21368,22.28084,1.887,135.0
+44,4957,Outside Kam Tin Kam Sheung Road Jadelong Garden (At side of lamppost U8373),Recycling bins at public places,Everyone,Yuen Long,114.074761,22.425691,1.881,136.9
+45,4630,San Lung Wai RCP (YL-66) at San Lung Wai,Recycling bins at public places,Everyone,Yuen Long,114.09575,22.44628,1.831,138.7
+46,6116,Tong Ming Street Park (nearby the entrance of Tong Ming Street under the elevated walkway),Recycling bins at public places,Everyone,Sai Kung,114.259024,22.309971,1.79,140.5
+47,54,"RCP YL-94, Tong Fong Tsuen, Ping Shan",Recycling bins at public places,Everyone,Yuen Long,114.006697,22.443885,1.766,142.3
+48,5782,"Main Entrance, Sha Tin Park, Yuen Wo Road",Recycling bins at public places,Everyone,Sha Tin,114.189433,22.38,1.733,144.0
+49,63,"Kam Sheung Road RCP (YL-57), Pat Heung",Recycling bins at public places,Everyone,Yuen Long,114.0844,22.42845,1.714,145.8
+50,2454,"Sui Wo Court, 10 Sui Wo Road, FoTan",Points of private estates and buildings,Residents only,Sha Tin,114.194348,22.393877,1.694,147.4
+51,6671,Cheung Fat Sports Centre,Recycling bins at public places,Everyone,Kwai Tsing,114.103119,22.362549,1.665,149.1
+52,1758,"Sorrento, 1 Austin Road West, Tsim Sha Tsui",Points of private estates and buildings,Residents only,Yau Tsim Mong,114.162246,22.306466,1.636,150.7
+53,47,At side of Tze Tong Tsuen RCP (YL-165),Recycling bins at public places,Everyone,Yuen Long,114.06484,22.43834,1.635,152.4
+54,5835,"Hong Kong Park, 19 Cotton Tree Drive (Near Kennedy Road)",Recycling bins at public places,Everyone,Central and Western,114.160324,22.276319,1.63,154.0
+55,4971,At outside of Tuen Tsz Wai Public Toilet (TM-114),Recycling bins at public places,Everyone,Tuen Mun,113.98084,22.42051,1.568,155.6
+56,290,"Fung Yuen Village RCP (TP-23) at Fung Yuen Village, Tai Po",Recycling bins at public places,Everyone,Tai Po,114.180613,22.465406,1.514,157.1
+57,238,Entrance of Fong Ma Po near Bus Stop,Recycling bins at public places,Everyone,Tai Po,114.142516,22.455846,1.415,158.5
+58,6787,Broadwood Road Rest Garden,Recycling bins at public places,Everyone,Wan Chai,114.185361,22.27375,1.415,159.9
+59,7176,"Tsuen Wan West Sports Centre, 68 Hoi On Road",Recycling bins at public places,Everyone,Tsuen Wan,114.100765,22.370673,1.404,161.3
+60,6246,Hang Hong Street Garden and Ma On Shan Recreation Ground (Near Entrance of Basketball Courts),Recycling bins at public places,Everyone,Sha Tin,114.227313,22.419752,1.388,162.7
+61,6371,Repulse Bay Beach (Near Public Carpark),Recycling bins at public places,Everyone,Southern,114.196553,22.237344,1.371,164.1
+62,2087,Galaxia,Points of private estates and buildings,Residents only,Wong Tai Sin,114.202132,22.341267,1.366,165.5
+63,4932,Wing Ping Village near Manor Garden,Recycling bins at public places,Everyone,Yuen Long,114.076994,22.499434,1.334,166.8
+64,5297,Tin Ha Road Bus Station (Opposite to the lamp post BD1556),Recycling bins at public places,Everyone,Yuen Long,113.99179,22.43645,1.332,168.1
+65,170,"Sheung Shui Wai, Sheung Pak Tsuen (N-18) at Sheung Shui Wai, Sheung Pak Tsuen",Recycling bins at public places,Everyone,North,114.125402,22.51053,1.313,169.4
+66,59,At side of Tin Lui Tsuen RCP (YL-20),Recycling bins at public places,Everyone,Yuen Long,114.02418,22.43243,1.311,170.7
+67,5840,Hong Kong Zoological and Botanical Gardens (Children Playgound),Recycling bins at public places,Everyone,Central and Western,114.154967,22.277014,1.292,172.0
+68,1805,Belair Gardens,Points of private estates and buildings,Residents only,Sha Tin,114.199516,22.385549,1.284,173.3
+69,5039,Hong Kong Film Archive,Recycling bins at public places,Everyone,Eastern,114.219818,22.285068,1.251,174.6
+70,7235,Tuen Mun Swimming Pool,Recycling bins at public places,Everyone,Tuen Mun,113.96933,22.38315,1.241,175.8
+71,17,"near entrance of Lo Tsing Shan Tsuen at So Kwun Wat Road, Tuen Mun",Recycling bins at public places,Everyone,Tuen Mun,113.999681,22.375684,1.238,177.0
+72,1701,"San Wai Court, 23 Tin King Road, Tuen Mun",Points of private estates and buildings,Residents only,Tuen Mun,113.9626,22.4044,1.214,178.3
+73,1891,"Baguio Villa, 550 Victoria Road, Pok Fu Lam",Points of private estates and buildings,Residents only,Southern,114.133879,22.262434,1.203,179.5
+74,6521,Choi Sai Woo Park (Near Bus Stop),Recycling bins at public places,Everyone,Eastern,114.20267,22.28712,1.197,180.7
+75,6364,Pao Yue Kong Swimming Pool (Near Main Entrance),Recycling bins at public places,Everyone,Southern,114.16615,22.245661,1.178,181.8
+76,2026,Tsui Chuk Garden,Points of private estates and buildings,Residents only,Wong Tai Sin,114.187678,22.346208,1.164,183.0
+77,5341,"Outside Eden Garden, Hang Tau Village, Sheung Shui",Recycling bins at public places,Everyone,North,114.10287,22.49062,1.145,184.1
+78,6414,Waterfall Bay Park (Nearby Barbecue Area),Recycling bins at public places,Everyone,Southern,114.134054,22.25186,1.137,185.3
+79,2258,"Pictorial Garden Phase 2, 23 On King Street, Shatin",Points of private estates and buildings,Residents only,Sha Tin,114.208434,22.395057,1.131,186.4
+80,6106,Po Tsui Park (nearby Male Toilet),Recycling bins at public places,Everyone,Sai Kung,114.253462,22.324283,1.129,187.5
+81,18,"At side of Kar Wo Lei Tsuen RCP(TM-47), Castle Peak Road, Tuen Mun, N.T.",Recycling bins at public places,Everyone,Tuen Mun,113.995358,22.370089,1.125,188.7
+82,1753,The Waterfront,Points of private estates and buildings,Residents only,Yau Tsim Mong,114.163065,22.304799,1.118,189.8
+83,1756,"Island Harbourview, 11 Hoi Fai Road, Tai Kok Tsui, Kowloon",Points of private estates and buildings,Residents only,Yau Tsim Mong,114.15764,22.31863,1.111,190.9
+84,4908,Junction of Kam Hang Road and Kam Tsin South Road (Opposite to No.50A minibus station at side of RCP),Recycling bins at public places,Everyone,North,114.110229,22.500652,1.109,192.0
+85,249,Yuen Leng Village (Near lamp-post GE0070),Recycling bins at public places,Everyone,Tai Po,114.15446,22.4749,1.106,193.1
+86,4983,Shan Tong New Village near LP EA7151,Recycling bins at public places,Everyone,Tai Po,114.17053,22.440794,1.095,194.2
+87,7233,Tuen Fu Road Community Garden,Recycling bins at public places,Everyone,Tuen Mun,113.979908,22.411164,1.094,195.3
+88,263,RCP No. TP 38 at San Tau Kok Village,Recycling bins at public places,Everyone,Tai Po,114.20775,22.46864,1.079,196.4
+89,6888,Essex Crescemt Rest Gardem,Recycling bins at public places,Everyone,Kowloon City,114.177234,22.328575,1.071,197.5
+90,245,Lo Tsz Tin Tsuen,Recycling bins at public places,Everyone,Tai Po,114.225991,22.471749,1.056,198.5
+91,2291,"Hiu Lai Court, 21 Hiu Kwong Street, Kwun Tong",Points of private estates and buildings,Residents only,Kwun Tong,114.229167,22.320615,1.046,199.6
+92,500,"Sai O Village, Sai Sha Road,(Near EB7664)",Recycling bins at public places,Everyone,Tai Po,114.254679,22.430531,1.044,200.6
+93,943,"Tai Tam Reservoir Road, Tai Tam Barbecue Site 1",Recycling bins at public places,Everyone,Southern,114.198111,22.258123,1.023,201.6
+94,6206,Cafeteria Old Beach (Near Light Refreshment Kiosk),Recycling bins at public places,Everyone,Tuen Mun,113.984818,22.37561,1.02,202.6
+95,258,Tai Om Village RCP (TP-70),Recycling bins at public places,Everyone,Tai Po,114.130844,22.444614,1.016,203.7
+96,76,Lo Uk Tsuen RCP (YL-59) at Lo Uk Tsuen,Recycling bins at public places,Everyone,Yuen Long,114.093392,22.43924,1.011,204.7
+97,5784,Pak Shek Kok Promenade (Near lamp post no. TPD31Y7),Recycling bins at public places,Everyone,Tai Po,114.20242,22.43448,1.009,205.7
+98,5613,Tsing Yi Promenade (Near Grand Horizon),Recycling bins at public places,Everyone,Kwai Tsing,114.11003,22.35197,1.004,206.7
+99,425,Adjacent to Tai Po Tsai Bus Terminus,Recycling bins at public places,Everyone,Sai Kung,114.259485,22.336374,0.996,207.7
+100,670,Pui Ching Road Government Offices,Recycling bins at public places,Everyone,Kowloon City,114.177082,22.3181,0.994,208.7
+101,1986,"Hong Sing Garden, 1 Po Lam Road North, Tseung Kwan O, New Territories",Points of private estates and buildings,Residents only,Sai Kung,114.252844,22.319353,0.987,209.7
+102,1781,"The Palazzo, 28 Lok King Street, Fo Tan",Points of private estates and buildings,Residents only,Sha Tin,114.198863,22.394692,0.984,210.6
+103,5774,"Ma On Shan Promenade, Ning Tai Road, Ma On Shan (adjacent to Toilet of Phase 2)",Recycling bins at public places,Everyone,Sha Tin,114.222754,22.416344,0.963,211.6
+104,4881,Kan Tau Tsuen,Recycling bins at public places,Everyone,North,114.17268,22.51704,0.957,212.6
+105,5879,Tuen Mun Promenade (near Tuen Mun Ferry Pier),Recycling bins at public places,Everyone,Tuen Mun,113.966243,22.372281,0.95,213.5
+106,1867,"Island Resort, 28 Siu Sai Wan Road, Chai Wan",Points of private estates and buildings,Residents only,Eastern,114.250954,22.266773,0.935,214.4
+107,6637,Hong Kong Coliseum,Recycling bins at public places,Everyone,Yau Tsim Mong,114.182029,22.301342,0.934,215.4
+108,375,At side of Nam Pin Wai Fiberglass RCP (SK-357),Recycling bins at public places,Everyone,Sai Kung,114.24868,22.35309,0.931,216.3
+109,91,Shing Uk Tsuen RCP (YL-98),Recycling bins at public places,Everyone,Yuen Long,114.01938,22.46397,0.927,217.2
+110,131,"Shan Ha Tsuen, Yuen Long (near mini bus station at Shan Ha Tsuen)",Recycling bins at public places,Everyone,Yuen Long,114.016795,22.432318,0.924,218.2
+111,5198,"Lohas Park Phase 4 Wings At Sea, 1 Lohas Park Road, Tseung Kwan O",Points of private estates and buildings,Residents only,Sai Kung,114.270628,22.293074,0.922,219.1
+112,88,Kam Sheung Road (Opposite to the lamp post U8464),Recycling bins at public places,Everyone,Yuen Long,114.09908,22.43019,0.915,220.0
+113,4854,Entrance outside of Chung Sum Wai Children's Playground,Recycling bins at public places,Everyone,Tai Po,114.150516,22.468756,0.913,220.9
+114,70,Shui Tau Tsuen RCP 2 (YL-28) at Shui Tau Tsuen RCP 2,Recycling bins at public places,Everyone,Yuen Long,114.062692,22.445774,0.908,221.8
+115,173,Tsiu Keng Market (N-23) at Tsiu Keng Market,Recycling bins at public places,Everyone,North,114.111294,22.47654,0.895,222.7
+116,352,"To Tau Village RCP (ST-68) at To Tau, Ma On Shan, NT",Recycling bins at public places,Everyone,Sha Tin,114.239583,22.43374,0.875,223.6
+117,1138,"The Hong Kong Federation of Youth Groups - Jockey Club Kin Sang Youth S.P.O.T. - G/F, Shun Sang House, Siu Hin Court, Tuen Mun, N.T.",Points of non-government organisations,Everyone,Tuen Mun,113.970622,22.407131,0.875,224.5
+118,2363,Broadview Court,Points of private estates and buildings,Residents only,Southern,114.165455,22.242757,0.864,225.3
+119,1665,Highland Park,Points of private estates and buildings,Residents only,Kwai Tsing,114.1303,22.3491,0.862,226.2
+120,260,RCP No. TP 10 at Pan Chung Village,Recycling bins at public places,Everyone,Tai Po,114.166319,22.444921,0.845,227.0
+121,2383,"South Horizons, 6 South Horizon Drive, South Horizon",Points of private estates and buildings,Residents only,Southern,114.145614,22.244,0.843,227.9
+122,149,Beside RCP N-50 of Wing Ling Wai,Recycling bins at public places,Everyone,North,114.150403,22.501543,0.829,228.7
+123,65,Tai Shu Ha Road East behind Lamp post FB0599,Recycling bins at public places,Everyone,Yuen Long,114.03745,22.42565,0.825,229.5
+124,2437,"Pokfulam Gardens, 180 Pok Fu Lam Road",Points of private estates and buildings,Residents only,Southern,114.1375,22.258119,0.81,230.3
+125,6914,Eden Manor,Points of private estates and buildings,Residents only,North,114.120083,22.500118,0.807,231.1
+126,2316,"Hong Wah Court, 2 Lin Tak Road, Lam Tin, Kowloon",Points of private estates and buildings,Residents only,Kwun Tong,114.239708,22.313994,0.794,231.9
+127,90,San Hing Tsuen RCP (YL-90) at San Hing Tsuen,Recycling bins at public places,Everyone,Yuen Long,113.98649,22.46441,0.781,232.7
+128,4628,"At side of To Fung Shan Road Refuse Collection Point (ST-53), To Fung Shan Road, Sha Tin",Recycling bins at public places,Everyone,Sha Tin,114.183989,22.381473,0.75,233.5
+129,4933,Tong Yan San Tsuen (near lamp post VD3311),Recycling bins at public places,Everyone,Yuen Long,114.00991,22.43186,0.735,234.2
+130,6569,Stubbs Road Garden (Near the Pavilion),Recycling bins at public places,Everyone,Wan Chai,114.179717,22.268587,0.734,234.9
+131,4920,Ko Po Tsuen(1),Recycling bins at public places,Everyone,Yuen Long,114.05527,22.44083,0.733,235.7
+132,5324,Sha Po Tsuen,Smart bins,Everyone,Yuen Long,114.054158,22.453622,0.727,236.4
+133,4858,Shuen Wan Chan Uk Village,Recycling bins at public places,Everyone,Tai Po,114.20798,22.461931,0.724,237.1
+134,104,"Ha Chuk Yuen Tsuen (Chi Lin Aged Home) RCP (YL-150) at Ha Chuk Yuen Tsuen, (Opposite to Chi Lin Aged Home)",Recycling bins at public places,Everyone,Yuen Long,114.056569,22.476118,0.721,237.8
+135,6816,Tai Hang Road / Pekins Road Amenity Plot,Recycling bins at public places,Everyone,Wan Chai,114.191222,22.270444,0.715,238.6
+136,1806,"Saddle Ridge Garden, 6 Kam Ying Road, Ma On Shan",Points of private estates and buildings,Residents only,Sha Tin,114.236071,22.424806,0.713,239.3
+137,2147,"Nan Fung Plaza, 8 Pui Shing Road, Hang Hau",Points of private estates and buildings,Residents only,Sai Kung,114.263791,22.314814,0.713,240.0
+138,254,Tai Po Road San Wai Bungalow RCP ( TP-4),Recycling bins at public places,Everyone,Tai Po,114.182635,22.437801,0.7,240.7
+139,5777,"Pek Shek Kok Promenade , Ma Liu Shui (near Southern Plaza)",Recycling bins at public places,Everyone,Sha Tin,114.214227,22.423345,0.697,241.4
+140,145,"At side of RCP, N-112 at Ho Sheung Heung Old Village, Shweung Shui",Recycling bins at public places,Everyone,North,114.110021,22.510773,0.69,242.1
+141,4426,"Grand Yoho, 9 Long Yat Road, Yuen Long, New Territories",Points of private estates and buildings,Residents only,Yuen Long,114.03681,22.44493,0.688,242.8
+142,311,Wong Nai Tau Bus Terminus,Recycling bins at public places,Everyone,Sha Tin,114.21792,22.38251,0.671,243.4
+143,5208,"Lohas Park Phase 5A Malibu, 1 Lohas Park Road, Tseung Kwan O",Points of private estates and buildings,Residents only,Sai Kung,114.268747,22.296491,0.659,244.1
+144,86,Wang Chau Tung Tau Wai Refuse Collection PointWang Chau Tung Tau Wai Refuse Collection Point (YL-76),Recycling bins at public places,Everyone,Yuen Long,114.02864,22.45363,0.655,244.7
+145,250,"At side of a public car park, Sheung Wun Yiu",Recycling bins at public places,Everyone,Tai Po,114.163977,22.436353,0.654,245.4
+146,278,"CARE Village RCP (TP-1) at CARE Village, Tai Po",Recycling bins at public places,Everyone,Tai Po,114.177673,22.442635,0.641,246.0
+147,4681,Shan Liu Road Bin Site,Recycling bins at public places,Everyone,Tai Po,114.22187,22.47191,0.639,246.7
+148,13,Lung Kwu Tan Seashore (near Lung Kwu Tan Village Management Office),Recycling bins at public places,Everyone,Tuen Mun,113.920099,22.390652,0.633,247.3
+149,2478,"Yue On Court, 3 Yue On Court Road, Ap Lei Chau",Points of private estates and buildings,Residents only,Southern,114.157755,22.242753,0.63,247.9
+150,2448,Tsuen Tak Gardens,Points of private estates and buildings,Residents only,Tsuen Wan,114.10676,22.37659,0.621,248.6
+151,387,Sheung Sze Wan RCP (SK-35),Recycling bins at public places,Everyone,Sai Kung,114.29112,22.30465,0.611,249.2
+152,5657,Tseung Kwan O Waterfront Park (nearby Lamp Post LT42),Recycling bins at public places,Everyone,Sai Kung,114.26243,22.301534,0.61,249.8
+153,121,Tai To Tsuen RCP (YL-39) at Tai To Tsuen,Recycling bins at public places,Everyone,Yuen Long,114.001747,22.434514,0.607,250.4
+154,4995,"Pavement near the lamp post CE-1747, Kap Pin Long Village car park.",Recycling bins at public places,Everyone,Sai Kung,114.26947,22.38666,0.604,251.0
+155,377,At side of Tseng Lan Shue Village Playground,Recycling bins at public places,Everyone,Sai Kung,114.237668,22.334962,0.603,251.6
+156,69,Shui Chiu San Tsuen RCP (YL-27),Recycling bins at public places,Everyone,Yuen Long,114.02863,22.422266,0.603,252.2
+157,3267,Scenic Villas,Points of private estates and buildings,Residents only,Southern,114.124934,22.269668,0.6,252.8
+158,6386,Stanley Main Beach (Near Flag Pole),Recycling bins at public places,Everyone,Southern,114.213923,22.221145,0.593,253.4
+159,241,San Tong RCP (TP-68),Recycling bins at public places,Everyone,Tai Po,114.136066,22.449624,0.577,254.0
+160,5053,Tong Yan San Tsuen Playground,Recycling bins at public places,Everyone,Yuen Long,114.0104,22.44142,0.568,254.5
+161,6448,So Kon Po Recreation Ground (Near Combination houses),Recycling bins at public places,Everyone,Wan Chai,114.188689,22.275516,0.566,255.1
+162,3992,"City Point, 48 Wing Shun Street, Tsuen Wan",Points of private estates and buildings,Residents only,Tsuen Wan,114.114805,22.364324,0.566,255.7
+163,1700,"Bellagio, 33 Castle Peak Road, Sham Tseng",Points of private estates and buildings,Residents only,Tsuen Wan,114.061169,22.366978,0.56,256.2
+164,2627,"Tai Po Centre, 8 On Pong Road, Tai Po, New Territories",Points of private estates and buildings,Residents only,Tai Po,114.169749,22.451738,0.559,256.8
+165,1749,"Aria Kowloon Peak, 51 Fung Shing Street, Ngau Chi Wan",Points of private estates and buildings,Residents only,Wong Tai Sin,114.21399,22.33912,0.557,257.4
+166,6782,Blue Pool Road Sitting-out Area,Recycling bins at public places,Everyone,Wan Chai,114.189139,22.266611,0.557,257.9
+167,1697,"Sea Crest Villa Phase 3, 18 Castle Peak Road, Tsing Lung Tau, Sham Tseng",Points of private estates and buildings,Residents only,Tsuen Wan,114.053832,22.363973,0.554,258.5
+168,4860,Cheung Muk Tau Village(2),Recycling bins at public places,Everyone,Tai Po,114.248381,22.428998,0.548,259.0
+169,240,Shek Ko Lung Tsuen,Recycling bins at public places,Everyone,Tai Po,114.157299,22.448745,0.543,259.6
+170,382,"Wai Sum Village, Mang Kung Uk",Recycling bins at public places,Everyone,Sai Kung,114.277245,22.315168,0.522,260.1
+171,3404,Larvotto,Points of private estates and buildings,Residents only,Southern,114.159222,22.240711,0.512,260.6
+172,2220,"Garden Vista, 11-17 On King Street, Sha Tin, New Territories",Points of private estates and buildings,Residents only,Sha Tin,114.20674,22.393237,0.509,261.1
+173,4647,Lung Mei Village RCP ( SK-375 ),Recycling bins at public places,Everyone,Tai Po,114.231616,22.472605,0.509,261.6
+174,6363,Middle Bay Beach,Recycling bins at public places,Everyone,Southern,114.19829,22.22963,0.502,262.1
+175,1760,"The Arch, 1 Austin Road West, Tsim Sha Tsui",Points of private estates and buildings,Residents only,Yau Tsim Mong,114.16324,22.30342,0.494,262.6
+176,4177,Lok Shun Path Barbecue Area,Recycling bins at public places,Everyone,Sha Tin,114.199788,22.399146,0.49,263.1
+177,1709,"Palatial Coast, Hong Fai Road, TMTL 400 Tai Lam Chung, Tuen Mun, New Territories",Points of private estates and buildings,Residents only,Tuen Mun,114.013904,22.367225,0.489,263.6
+178,49,"Ha Yau Tin Tsuen RCP , Yau Tin West Road, Shap Pat Heung (YL-7)",Recycling bins at public places,Everyone,Yuen Long,114.037931,22.439027,0.487,264.1
+179,179,Kwai Tei Village RCP (N-37),Recycling bins at public places,Everyone,North,114.15942,22.50972,0.482,264.5
+180,6874,Moray Road Children's Playground,Recycling bins at public places,Everyone,Kowloon City,114.180216,22.331067,0.479,265.0
+181,4910,"Sai Keng Village Sai Sha Road fiberglass refuse collection point (SK-303) at Sai Keng Village, Sai Sha Road",Recycling bins at public places,Everyone,Tai Po,114.26611,22.417778,0.475,265.5
+182,4645,1-25 Mei Wo Circuit,Recycling bins at public places,Everyone,Sha Tin,114.18799,22.393739,0.474,266.0
+183,2212,Bel Air Heights,Points of private estates and buildings,Residents only,Wong Tai Sin,114.202012,22.341927,0.468,266.4
+184,4643,Fo Tan Village,Recycling bins at public places,Everyone,Sha Tin,114.195569,22.395615,0.467,266.9
+185,2606,"Marina Garden, 280 Wu Chui Road, Tuen Mun, New Territories",Points of private estates and buildings,Residents only,Tuen Mun,113.971052,22.371854,0.461,267.4
+186,57,At side of Wong Uk Tsuen RCP (YL-11),Recycling bins at public places,Everyone,Yuen Long,114.039444,22.446389,0.457,267.8
+187,4977,Ma On Kong Refuse Collection Point (Next to lamppost CD0843),Recycling bins at public places,Everyone,Yuen Long,114.06674,22.41498,0.455,268.3
+188,162,Chung Pak Long Tsuen (North) RCP (N-1),Recycling bins at public places,Everyone,North,114.118471,22.503386,0.454,268.7
+189,2609,"Rambler Crest, 1 Tsing Yi Road, Tsing Yi",Points of private estates and buildings,Residents only,Kwai Tsing,114.110363,22.342901,0.453,269.2
+190,6375,Shek O Beach (Near Obstacle Golf Course),Recycling bins at public places,Everyone,Southern,114.251292,22.229716,0.441,269.6
+191,3835,"Knight Court, 38 Shing Tai Road, Chai Wan",Points of private estates and buildings,Residents only,Eastern,114.240425,22.273178,0.441,270.1
+192,626,"Open space at Our Lady of Lourdes Catholic Kindergarten, Yung Shue Wan, Lamma Island",Recycling bins at public places,Everyone,Islands,114.115221,22.224838,0.435,270.5
+193,4864,Kau Lung Hang Lo Wai Village,Recycling bins at public places,Everyone,Tai Po,114.15621,22.48033,0.432,270.9
+194,5079,Che Ha Village,Recycling bins at public places,Everyone,Tai Po,114.261765,22.429272,0.431,271.4
+195,370,Po Lo Che RCP (SK-57),Recycling bins at public places,Everyone,Sai Kung,114.26458,22.38264,0.431,271.8
+196,125,Wai Chai Tsuen RCP (YL-146) at Wai Chai Tsuen,Recycling bins at public places,Everyone,Yuen Long,114.058681,22.479721,0.43,272.2
+197,571,"Pavement in front of No. 8A, Lo Wai Tsuen, Pui O, South Lantau, Waste Separation Bin Collection Point Located at Lo Wai Tsuen Bus Stop, Pui O",Recycling bins at public places,Everyone,Islands,113.979158,22.244474,0.416,272.6
+198,5151,"St Martin, 12 Fo Chun Road, Pak Shek Kok",Points of private estates and buildings,Residents only,Tai Po,114.204177,22.430292,0.41,273.1
+199,6016,Kai Tak Avenue Park (Pet Garden),Recycling bins at public places,Everyone,Kowloon City,114.199651,22.33119,0.41,273.5
+200,4927,Mai Po Tsuen,Recycling bins at public places,Everyone,Yuen Long,114.06144,22.493,0.408,273.9
+201,237,Entrance of Wai Tau,Recycling bins at public places,Everyone,Tai Po,114.148556,22.46389,0.406,274.3
+202,7247,Fuk Hang Tsuen Basketball Court,Recycling bins at public places,Everyone,Tuen Mun,113.989801,22.416946,0.396,274.7
+203,6210,Golden Beach (Near First-Aid Room A),Recycling bins at public places,Everyone,Tuen Mun,113.988218,22.372685,0.395,275.1
+204,4967,"Opposite to Village Office, Yuen Kong San Tsuen (near lamppost VG0269)",Recycling bins at public places,Everyone,Yuen Long,114.07434,22.42053,0.395,275.5
+205,420,Ma Yau Tong Village RCP (SK-2) at Po Lam Road (Opposite to Ma Yau Tong Village),Recycling bins at public places,Everyone,Sai Kung,114.245405,22.319798,0.393,275.9
+206,11,At side of Tsing Yi Street RCP (near Castle Peak Villa),Recycling bins at public places,Everyone,Tuen Mun,114.006028,22.365304,0.392,276.3
+207,150,"Beside RCP N-44 of Lung Yeuks Tau, San Wai",Recycling bins at public places,Everyone,North,114.148209,22.507609,0.387,276.6
+208,6303,"Koko Hills, 3 Ko Ling Road, Lam Tin, Kowloon",Recycling bins at public places,Everyone,Kwun Tong,114.22983,22.30451,0.383,277.0
+209,544,"Tai Tei Tong RCP, Mui Wo, Lantau, Tai Tei Tong Refuse Collection Point, Mui Wo",Recycling bins at public places,Everyone,Islands,113.991684,22.267538,0.38,277.4
+210,2223,King Tsui Court,Points of private estates and buildings,Residents only,Eastern,114.230922,22.260257,0.369,277.8
+211,523,Ting Fung Street RCP (TW-7),Recycling bins at public places,Everyone,Tsuen Wan,114.12779,22.3719,0.364,278.1
+212,1731,"Laguna Verde, 8 Laguna Verde Avenue, Hung Hom",Points of private estates and buildings,Residents only,Kowloon City,114.192068,22.307448,0.362,278.5
+213,398,Wo Mei Village,Recycling bins at public places,Everyone,Sai Kung,114.25255,22.35124,0.359,278.9
+214,275,RCP No. TP 97 at Ha Hang Village Site III,Recycling bins at public places,Everyone,Tai Po,114.186801,22.462808,0.358,279.2
+215,1969,Mei Chung Court,Points of private estates and buildings,Residents only,Sha Tin,114.173496,22.380577,0.354,279.6
+216,501,"Near Lamppost V0948, Pan Long Wan Road, Pan Long Wan, Sai Kung",Recycling bins at public places,Everyone,Sai Kung,114.285148,22.314458,0.348,279.9
+217,315,Pavement of Kau To Shan Road near Ma Ling Path,Recycling bins at public places,Everyone,Sha Tin,114.20553,22.408079,0.348,280.3
+218,4998,"Silver Cape Road, Clear Water Bay (Near Hawaii Garden Block B)",Recycling bins at public places,Everyone,Sai Kung,114.273547,22.320923,0.347,280.6
+219,128,Shan Pui Tsuen RCP (YL-214) at Shan Pui Tsuen,Recycling bins at public places,Everyone,Yuen Long,114.035417,22.452072,0.345,281.0
+220,4700,Tai Po Mei Tsuen (1),Recycling bins at public places,Everyone,Tai Po,114.20015,22.42409,0.342,281.3
+221,7244,Tsing Shan Children's Playground,Recycling bins at public places,Everyone,Tuen Mun,113.979642,22.388898,0.341,281.6
+222,6968,Kwu Tung Playground,Recycling bins at public places,Everyone,North,114.10065,22.50464,0.339,282.0
+223,2880,"The Cairnhill, 108 Tsuen Kam Road, Tsuen Wan Town Centre",Points of private estates and buildings,Residents only,Tsuen Wan,114.10987,22.384679,0.325,282.3
+224,4703,Ping Yeung Tsuen (2),Recycling bins at public places,Everyone,North,114.16095,22.53277,0.325,282.6
+225,25,"Tsing Shan Tsuen Hing Choi Street Refuse Collection Point (TM-26) at Tsing Shan Tsuen, Hing Choi Street",Recycling bins at public places,Everyone,Tuen Mun,113.966077,22.392358,0.323,283.0
+226,380,"Entrance of Ha Yeung Village, junction between Ha Yeung Road and Clear Water Bay Road",Recycling bins at public places,Everyone,Sai Kung,114.285251,22.304309,0.322,283.3
+227,3235,Tregunter,Points of private estates and buildings,Residents only,Central and Western,114.152641,22.274545,0.322,283.6
+228,40,At side of Lau Fau Shan Roundabout Public Toilet,Recycling bins at public places,Everyone,Yuen Long,113.983916,22.466512,0.321,283.9
+229,6957,Sheung Shui Swimming Pool,Recycling bins at public places,Everyone,North,114.131613,22.50572,0.317,284.2
+230,331,Dor Shek Village RCP (ST-41),Recycling bins at public places,Everyone,Sha Tin,114.20093,22.37717,0.316,284.6
+231,2048,Ching Lai Court,Points of private estates and buildings,Residents only,Sham Shui Po,114.135552,22.339398,0.316,284.9
+232,1797,"Festival City, 1 Mei Tin Road, Tai Wa",Points of private estates and buildings,Residents only,Sha Tin,114.175549,22.36995,0.312,285.2
+233,2039,Hampton Place,Points of private estates and buildings,Residents only,Yau Tsim Mong,114.155282,22.320863,0.312,285.5
+234,151,"Beside RCP N-184 at the San Uk Tsai Tsuen, Fanling",Recycling bins at public places,Everyone,North,114.177654,22.51039,0.308,285.8
+235,447,Pak Kong Old Village RCP (SK-52),Recycling bins at public places,Everyone,Sai Kung,114.2597,22.37852,0.306,286.1
+236,281,"Yue Kok Village Site II RCP (TP-22) at Yue Kok Village Site II, Tai Po",Recycling bins at public places,Everyone,Tai Po,114.176763,22.457395,0.305,286.4
+237,6873,Man Fuk Road Garden,Recycling bins at public places,Everyone,Kowloon City,114.174633,22.320609,0.304,286.7
+238,4964,Kong Tai Road (near lamppost GD0702),Recycling bins at public places,Everyone,Yuen Long,114.07353,22.44453,0.303,287.0
+239,7467,"The Education University of Hong Kong, G/F, Block B4, Tai Po Campus, The Education University of Hong Kong",Smart bins,Everyone,Tai Po,114.19433,22.468709,0.302,287.3
+240,6567,Southorn Playground (Junction of Luard Road and Hennessy Road) (Near Basketabll Court No.3),Recycling bins at public places,Everyone,Wan Chai,114.117235,22.276752,0.3,287.6
+241,132,Entrance of Tan Kwai Tsuen (near Tan Kwai Tsuen Public Toilet YL-88),Recycling bins at public places,Everyone,Yuen Long,113.997057,22.426005,0.299,287.9
+242,1885,The Manhattan,Points of private estates and buildings,Residents only,Southern,114.217429,22.229123,0.298,288.2
+243,358,Tui Min Hoi permanent RCP at Hong Kin Road near Kwun Mun Fishermen Village Tui Min Hoi,Recycling bins at public places,Everyone,Sai Kung,114.27064,22.37631,0.293,288.5
+244,1820,"Deerhill Bay, 4699 Tai Po Road, Tai Po Kau",Points of private estates and buildings,Residents only,Tai Po,114.197919,22.432074,0.29,288.8
+245,2863,Kingsford Terrace,Points of private estates and buildings,Residents only,Wong Tai Sin,114.210863,22.340655,0.286,289.1
+246,2954,"Central Park Towers, 2 Tin Yan Road, Tin Shui Wai",Points of private estates and buildings,Residents only,Yuen Long,114.001315,22.459254,0.286,289.4
+247,1757,"The Cullinan, 1 Austin Road West, Tsim Sha Tsui",Points of private estates and buildings,Residents only,Yau Tsim Mong,114.160821,22.30552,0.282,289.7
+248,546,"Tong Fuk Bus Terminus, Lantau",Recycling bins at public places,Everyone,Islands,113.932371,22.227551,0.279,289.9
+249,480,Fiberglass refuse collection point (SK-337) at Tso Wo Hang near Lamp post No. M5820-2,Recycling bins at public places,Everyone,Sai Kung,114.287332,22.395451,0.275,290.2
+250,4447,Wah Yuen Chuen,Points of private estates and buildings,Residents only,Kwai Tsing,114.135575,22.349752,0.272,290.5
+251,10,Public Light Bus Terminus at So Kwun Wat (near Lee Uk Tsuen),Recycling bins at public places,Everyone,Tuen Mun,114.00735,22.37692,0.269,290.7
+252,198,Lin Tong Mei (N-94) at Lin Tong Mei,Recycling bins at public places,Everyone,North,114.112744,22.481965,0.268,291.0
+253,4924,Junction of Clear Water Bay Road and Pak Shek Toi Road,Recycling bins at public places,Everyone,Sai Kung,114.245321,22.338464,0.267,291.3
+254,450,"Nam Shan Village RCP (SK-58) at Nam Shan Village, near lamp post No. EA0038",Recycling bins at public places,Everyone,Sai Kung,114.264012,22.388591,0.266,291.5
+255,4905,Fung Wong Wu,Recycling bins at public places,Everyone,North,114.14675,22.53731,0.265,291.8
+256,298,Tung Tsz Village Bin-site Tai Po,Recycling bins at public places,Everyone,Tai Po,114.19977,22.4716,0.265,292.1
+257,511,"Opposite to 180, Yau Ma Hom Road",Recycling bins at public places,Everyone,Tsuen Wan,114.13434,22.371458,0.265,292.3
+258,2367,Wylie Court,Points of private estates and buildings,Residents only,Yau Tsim Mong,114.178923,22.307852,0.259,292.6
+259,115,Ha Tsuen Road V.M.O. RCP (YL-190) at Ha Tsuen Road V.M.O.,Recycling bins at public places,Everyone,Yuen Long,113.993783,22.446475,0.257,292.9
+260,5018,Ma Tin Tsuen Public toilet near RCP,Recycling bins at public places,Everyone,Yuen Long,114.023882,22.440124,0.256,293.1
+261,2000,"Mount Haven, 3 Liu To Road, Tsing Yi",Points of private estates and buildings,Residents only,Kwai Tsing,114.095808,22.353137,0.253,293.4
+262,2535,"Marina Cove, 380 Hiram's Highway, Pak Sha Wan",Points of private estates and buildings,Residents only,Sai Kung,114.252618,22.356919,0.252,293.6
+263,2735,"The Grandville, 2 Lok Kwai Path, Fo Tan",Points of private estates and buildings,Residents only,Sha Tin,114.194267,22.401013,0.25,293.9
+264,4508,Solaria,Points of private estates and buildings,Residents only,Tai Po,114.205268,22.429559,0.249,294.1
+265,347,Sha Tin Heights Road RCP (ST-51) at Sha Tin Heights Road at side of lamp post AE0049,Recycling bins at public places,Everyone,Sha Tin,114.171494,22.370629,0.247,294.4
+266,1900,"The Leighton Hill, 2B Broadwood Road, Happy Valley",Points of private estates and buildings,Residents only,Wan Chai,114.184418,22.275885,0.244,294.6
+267,64,"Kam Sheung Road, at side of Wing Hing Wai bin site, Pat Heung",Recycling bins at public places,Everyone,Yuen Long,114.09412,22.43008,0.242,294.9
+268,184,Tong Hang Tsuen RCP (N-48),Recycling bins at public places,Everyone,North,114.149368,22.489462,0.24,295.1
+269,147,RCP N-34 at Hung Leng,Recycling bins at public places,Everyone,North,114.168003,22.514394,0.239,295.3
+270,253,She Shan Road (adjacent lamppost EB5955),Recycling bins at public places,Everyone,Tai Po,114.143848,22.45001,0.238,295.6
+271,6892,Ho Man Tin Hill Road Rest Garden,Recycling bins at public places,Everyone,Kowloon City,114.17678,22.314244,0.236,295.8
+272,108,Shek Wu Tong V.M.O RCP (YL-166) at Shek Wu Tong V.M.O,Recycling bins at public places,Everyone,Yuen Long,114.072847,22.427284,0.236,296.0
+273,24,Kei Lun Wai Refuse Collection Point (TM-24) at Kei Lun Wai,Recycling bins at public places,Everyone,Tuen Mun,113.976269,22.411515,0.236,296.3
+274,985,"Pok Fu Lam Reservoir Road, PFL/R02F",Recycling bins at public places,Everyone,Southern,114.13636,22.264822,0.235,296.5
+275,58,At side of Tai Tong Tsuen (roundabout) RCP (YL-8),Recycling bins at public places,Everyone,Yuen Long,114.02545,22.41805,0.235,296.7
+276,1783,"Lake Silver, 599 Sai Sha Road, Shatin, New Territories",Points of private estates and buildings,Residents only,Sha Tin,114.244943,22.428583,0.234,297.0
+277,106,"Lo Ma Chau RCP (YL-155) at Lo Ma Chau, San Tin",Recycling bins at public places,Everyone,Yuen Long,114.080624,22.507284,0.233,297.2
+278,2013,Scenery Garden,Points of private estates and buildings,Residents only,Sha Tin,114.192355,22.39395,0.233,297.4
+279,7174,Tsuen King Circuit Playground,Recycling bins at public places,Everyone,Tsuen Wan,114.106277,22.379189,0.233,297.7
+280,445,"Habitat, Mang Kung Wo Road RCP (SK-49)",Recycling bins at public places,Everyone,Sai Kung,114.25956,22.3671,0.232,297.9
+281,2610,Hanley Villa,Points of private estates and buildings,Residents only,Tsuen Wan,114.091456,22.369436,0.226,298.1
+282,2102,"Banyan Garden, 863 Lai Chi Kok Road, Cheung Sha Wan",Points of private estates and buildings,Residents only,Sham Shui Po,114.14728,22.334292,0.226,298.4
+283,4073,Queen Mary Hospital - 102 Pok Fu Lam Road,Recycling bins at public places,Everyone,Southern,114.131085,22.270452,0.225,298.6
+284,84,Kam Chin Wai RCP (YL-73) at Kam Chin Wai,Recycling bins at public places,Everyone,Yuen Long,114.07292,22.43363,0.223,298.8
+285,123,Fung Kong Tsuen (entrance) RCP(YL-131) at Fung Kong Tsuen (entrance),Recycling bins at public places,Everyone,Yuen Long,113.989883,22.459911,0.222,299.0
+286,441,Nam Wai RCP (SK-42) at Nam Wai Village No.97 A,Recycling bins at public places,Everyone,Sai Kung,114.259936,22.355439,0.221,299.3
+287,213,Kai Leng Tsuen RCP (N-152),Recycling bins at public places,Everyone,North,114.129172,22.494953,0.221,299.5
+288,4160,Stone Nullah Lane Garden,Recycling bins at public places,Everyone,Wan Chai,114.17355,22.272887,0.218,299.7
+289,3792,Tsing Yung Terrance,Points of private estates and buildings,Residents only,Tuen Mun,113.983392,22.37932,0.216,299.9
+290,216,Ha Ma Tseuk Leng RCP (N-167) at Ha Ma Tseuk Leng,Recycling bins at public places,Everyone,North,114.203752,22.531629,0.216,300.1
+291,499,Junction of Ho Chung Road and access to Wang Che Village (oppsite to Wang Che bin-site near Notice board),Recycling bins at public places,Everyone,Sai Kung,114.239858,22.356005,0.212,300.3
+292,3502,Villa Monte Rosa,Points of private estates and buildings,Residents only,Wan Chai,114.182705,22.264949,0.211,300.5
+293,396,Junction of Silver Crest Road and Silver Terrace Road,Recycling bins at public places,Everyone,Sai Kung,114.270416,22.32604,0.21,300.8
+294,72,"Tin Lui Tsuen RCP (YL-32) at Tin Lui Tsuen, Tai Tong Road",Recycling bins at public places,Everyone,Yuen Long,114.02853,22.43157,0.208,301.0
+295,124,Ngau Tam Mei Entrance RCP (YL-145) at Ngau Tam Mei Entrance,Recycling bins at public places,Everyone,Yuen Long,114.057665,22.480206,0.207,301.2
+296,167,Ping Kong San Tsuen Playground (58K),Recycling bins at public places,Everyone,North,114.122932,22.490314,0.207,301.4
+297,589,"Yung Shue Wan Main Street RCP at Yung Shue Wan Main Street, Lamma, Yung Shue Wan Main Street Refuse Collection Point",Recycling bins at public places,Everyone,Islands,114.111262,22.226948,0.207,301.6
+298,146,"At side of Refuse Collection Point (RCP), N-68 at Hang Tau Road, Sheung Shui",Recycling bins at public places,Everyone,North,114.103421,22.498911,0.206,301.8
+299,3443,Peninsula Village (Discovery Bay),Points of private estates and buildings,Residents only,Islands,114.022771,22.294824,0.206,302.0
+300,1719,"Locwood Court, Kingswood Villas",Points of private estates and buildings,Residents only,Yuen Long,114.00092,22.45161,0.204,302.2
+301,300,"Opposite to House No. 28B, of Pak Ngau Shek (near lamp post V4727)",Recycling bins at public places,Everyone,Tai Po,114.12472,22.44051,0.204,302.4
+302,771,"Tai Mong Tsai Bicycle Track, SKW/B/208 Tai Mong Tsai Barbecue Site No. 10",Recycling bins at public places,Everyone,Sai Kung,114.297305,22.391629,0.203,302.6
+303,463,"Yau Yue Wan RCP (SK-84) at Yau Yue Wan, at side of lamp post No. EA 0753",Recycling bins at public places,Everyone,Sai Kung,114.259579,22.327906,0.202,302.8
+304,1992,"Pacific View, 38 Tai Tam Road, Stanley",Points of private estates and buildings,Residents only,Southern,114.218538,22.229538,0.201,303.0
+305,105,Mo Fan Heung RCP (YL-152) at Mo Fan Heung,Recycling bins at public places,Everyone,Yuen Long,114.053049,22.459893,0.199,303.2
+306,1839,Clovelly Court,Points of private estates and buildings,Residents only,Central and Western,114.153226,22.274214,0.199,303.4
+307,496,Mau Po fiberglass refuse collection point (SK-430) at Mau Po,Recycling bins at public places,Everyone,Sai Kung,114.29431,22.30113,0.196,303.6
+308,1785,"Peak One Phase 1, 63 Mei Tin Road, Tai Wai",Points of private estates and buildings,Residents only,Sha Tin,114.178903,22.381462,0.194,303.8
+309,557,"In front of No.102 Shek Tsai Po Street, Tai O",Recycling bins at public places,Everyone,Islands,113.860318,22.255235,0.194,304.0
+310,4655,Tai Wai New Village (1),Recycling bins at public places,Everyone,Sha Tin,114.175087,22.373794,0.191,304.2
+311,385,at side of Hing King Shek RCP,Recycling bins at public places,Everyone,Sai Kung,114.252778,22.363889,0.19,304.4
+312,1843,"Dynasty Court, 23 Old Peak Road, Mid-Levels",Points of private estates and buildings,Residents only,Central and Western,114.152925,22.275279,0.189,304.6
+313,483,Fiberglass refuse collection point (SK-344) at Che Keng Tuk Road near Lamp post No. EA0090-4,Recycling bins at public places,Everyone,Sai Kung,114.264994,22.372223,0.188,304.8
+314,3166,Pearl Gardens,Points of private estates and buildings,Residents only,Central and Western,114.150558,22.278012,0.186,304.9
+315,2808,"Lido Garden, 41-63 Castle Peak Road, Sham Tseng",Points of private estates and buildings,Residents only,Tsuen Wan,114.058879,22.366202,0.186,305.1
+316,1907,Mount Butler Quarters,Points of private estates and buildings,Residents only,Wan Chai,114.196383,22.271558,0.181,305.3
+317,7545,"Monaco One & Monaco Marine - 10 Muk Tai Street, Kai Tak, Kowloon",Points of private estates and buildings,Residents only,Kowloon City,114.199329,22.32681,0.18,305.5
+318,6466,King's Park Recreation Ground (Near Ticketing),Recycling bins at public places,Everyone,Yau Tsim Mong,114.173735,22.310891,0.179,305.7
+319,393,Ngau Liu refuse collection point (SK-427),Recycling bins at public places,Everyone,Sai Kung,114.27339,22.3924,0.179,305.8
+320,3186,Victoria Garden,Points of private estates and buildings,Residents only,Southern,114.126292,22.270544,0.179,306.0
+321,580,"Junction of Fa Peng Road and Kwun Yam Wan Road, Cheung Chau",Recycling bins at public places,Everyone,Islands,114.034361,22.205613,0.179,306.2
+322,7190,"Pai Tau Village Playground, Pai Tau Street",Recycling bins at public places,Everyone,Sha Tin,114.187171,22.385001,0.178,306.4
+323,4704,"Pei Mei Village RCP, Tung Chung",Recycling bins at public places,Everyone,Islands,113.94106,22.28063,0.178,306.6
+324,2224,"Serene Court, 35 Sai Ning Street, Kennedy Town",Points of private estates and buildings,Residents only,Central and Western,114.120681,22.281288,0.178,306.7
+325,7211,Tai Po Tau Playground,Recycling bins at public places,Everyone,Tai Po,114.15914,22.45392,0.177,306.9
+326,1808,"Monte Vista, 9 Sha On Street, Ma On Shan",Points of private estates and buildings,Residents only,Sha Tin,114.244353,22.427443,0.176,307.1
+327,4914,Junction between Ping Tong Street West and Ping Tong Street South,Recycling bins at public places,Everyone,Yuen Long,114.00718,22.43917,0.176,307.3
+328,6301,"The Henley, 7 Muk Tai Street, Kai Tak, Kowloon",Points of private estates and buildings,Residents only,Kowloon City,114.19776,22.32761,0.175,307.4
+329,2281,"Hong Kong Gold Coast Phase 2, 1 Castle Peak Road, Castle Peak Bay",Points of private estates and buildings,Residents only,Tuen Mun,113.993922,22.367749,0.173,307.6
+330,376,At side of Fei Ngo Shan RCP (SK-5),Recycling bins at public places,Everyone,Sai Kung,114.229707,22.337235,0.172,307.8
+331,282,Sam Mun Tsai Bus Stop RCP (TP-31),Recycling bins at public places,Everyone,Tai Po,114.21388,22.4568,0.171,308.0
+332,3230,The Lily,Points of private estates and buildings,Residents only,Southern,114.200164,22.235537,0.171,308.1
+333,3951,"GREEN@YUEN LONG - 65 Tin Wah Road, Tin Shui Wai",Recycling Stations,Everyone,Yuen Long,114.008768,22.462365,0.17,308.3
+334,1922,"Caritas Mok Cheung Sui Kin Community Centre - 27 Pokfield Road, Kennedy Town,Hong Kong",Points of non-government organisations,Everyone,Central and Western,114.129708,22.280316,0.17,308.5
+335,2049,"Ching Wah Court, 22 Tsing Chin Street, Tsing Yi",Points of private estates and buildings,Residents only,Kwai Tsing,114.100667,22.348815,0.17,308.6
+336,369,Wong Yue Tan Refuse Collection Point,Recycling bins at public places,Everyone,Tai Po,114.204941,22.46156,0.167,308.8
+337,2463,"Peridot Court, 9 Yu Chui Street, So Kwun Wat",Points of private estates and buildings,Residents only,Tuen Mun,113.997985,22.366271,0.167,309.0
+338,6216,Siu Lun Sports Centre,Recycling bins at public places,Everyone,Tuen Mun,113.979026,22.384546,0.167,309.1
+339,52,At side of San Wai (Ha Tsuen) RCP (YL-128),Recycling bins at public places,Everyone,Yuen Long,113.9906,22.450595,0.166,309.3
+340,152,"Beside AP N-23 at the Liu Pok Tsuen, Sheung Shui",Recycling bins at public places,Everyone,North,114.104026,22.527199,0.164,309.5
+341,582,Pavement at junction of Tsan Tuen Road and Cheung Chau Sai Tai Road (at side of Tsan Tuen Road RCP),Recycling bins at public places,Everyone,Islands,114.019978,22.200731,0.164,309.6
+342,340,"Chek Nai Ping, Tai Po Road RCP (ST-16) (near lamp post EB0064)",Recycling bins at public places,Everyone,Sha Tin,114.19993,22.41963,0.164,309.8
+343,2926,Greenery Garden,Points of private estates and buildings,Residents only,Central and Western,114.128282,22.275152,0.163,310.0
+344,569,"At side of Shek Mun Kap Public Toilet, Tung Chung",Recycling bins at public places,Everyone,Islands,113.93101,22.26916,0.162,310.1
+345,5179,"La Vetta, 68 Lai Ping Road, Sha Tin",Points of private estates and buildings,Residents only,Sha Tin,114.202549,22.413982,0.162,310.3
+346,989,"At side of Kong Tau Tsuen Refuse Collection Point, Yuen Long",Recycling bins at public places,Everyone,Yuen Long,114.03631,22.4353,0.162,310.4
+347,5688,Shek Kip Mei Park (Near Male Changing Room of Shek Kip Mei Park Tennis Courts,Recycling bins at public places,Everyone,Sham Shui Po,114.169978,22.338236,0.161,310.6
+348,6154,"Silver Mine Bay Beach, Lantau Island (near barbeque site)",Recycling bins at public places,Everyone,Islands,113.998863,22.2703,0.161,310.8
+349,280,Nam Hang Village RCP (TP-20),Recycling bins at public places,Everyone,Tai Po,114.16907,22.45837,0.16,310.9
+350,6442,Mong Kok Stadium (Near switch room no.7 ),Recycling bins at public places,Everyone,Yau Tsim Mong,114.17275,22.32547,0.16,311.1
+351,6571,Stubbs Road Lookout (Near the Drinking Fountain),Recycling bins at public places,Everyone,Wan Chai,114.175937,22.270255,0.159,311.2
+352,269,RCP No. TP 85 at Shan Tong,Recycling bins at public places,Everyone,Tai Po,114.169085,22.440377,0.158,311.4
+353,397,At the bin site near lamp post No. N2567 at Tai Wan Village,Recycling bins at public places,Everyone,Sai Kung,114.279167,22.395278,0.158,311.6
+354,4478,Mount Regalia,Points of private estates and buildings,Residents only,Sha Tin,114.201046,22.411057,0.157,311.7
+355,4608,Big Wave Bay Beach (Public Carpark),Recycling bins at public places,Everyone,Southern,114.245763,22.246898,0.157,311.9
+356,1830,"Hillsborough Court, 18 Old Peak Road, Mid-Levels",Points of private estates and buildings,Residents only,Central and Western,114.152319,22.275003,0.157,312.0
+357,6553,Bowen Road Garden,Recycling bins at public places,Everyone,Central and Western,114.16599,22.27276,0.156,312.2
+358,3842,REGALIA BAY,Points of private estates and buildings,Residents only,Southern,114.21287,22.207701,0.156,312.3
+359,610,Peng Chau Public Pier (Near Lamp Post DC0327),Recycling bins at public places,Everyone,Islands,114.03836,22.28397,0.155,312.5
+360,2886,"Kam Fung Garden, 458-466 Castle Peak Road",Points of private estates and buildings,Residents only,Tsuen Wan,114.10759,22.376391,0.153,312.7
+361,5080,"Tai Lam Chung Road (near lamppost FB4883), Tai Lam Chung Village, Tai Lam Chung",Recycling bins at public places,Everyone,Tuen Mun,114.02195,22.36604,0.15,312.8
+362,568,"Near Lamppost FC3510, outside Shui Hau Rural Committee Office, Shui Hau, Lantau",Recycling bins at public places,Everyone,Islands,113.914231,22.221128,0.149,313.0
+363,196,Muk Min Tau Tsuen (N-87) at Muk Min Tau Tsuen,Recycling bins at public places,Everyone,North,114.217233,22.543452,0.149,313.1
+364,203,Tai Po Tin RCP (N-111) at Tai Po Tin,Recycling bins at public places,Everyone,North,114.155195,22.528526,0.144,313.2
+365,6818,Tai Hang Road Rest Garden,Recycling bins at public places,Everyone,Wan Chai,114.192361,22.274222,0.144,313.4
+366,689,"Ta Kwu Ling Rural Centre Government Building - 136 Ping Che Road, Ta Kwu Ling",Recycling bins at public places,Everyone,North,114.160552,22.524533,0.143,313.5
+367,2918,Beach Village (Discovery Bay),Points of private estates and buildings,Residents only,Islands,114.015154,22.29634,0.142,313.7
+368,4885,Tsiu Keng Pang Uk,Recycling bins at public places,Everyone,North,114.102722,22.476335,0.14,313.8
+369,4976,Kwun Ping Road next to Lamp Post EB2976 and Notice Board,Recycling bins at public places,Everyone,Sha Tin,114.212202,22.364008,0.14,314.0
+370,158,Loi Tung Tsuen RCP (N-160),Recycling bins at public places,Everyone,North,114.181994,22.521687,0.14,314.1
+371,5038,The end of Ham Tin Kau Tsuen RCP,Recycling bins at public places,Everyone,Islands,113.98244,22.23897,0.139,314.2
+372,471,"Tin Liu, Sai Sha Road fiberglass refuse collection point (SK-304) at Tin Liu, Sai Sha Road",Recycling bins at public places,Everyone,Tai Po,114.263681,22.424069,0.138,314.4
+373,3308,Scenic Garden,Points of private estates and buildings,Residents only,Central and Western,114.143284,22.28204,0.137,314.5
+374,3303,"Fulham Garden, 84 Pokfulam Road, Mid-Levels West",Points of private estates and buildings,Residents only,Central and Western,114.132024,22.27987,0.136,314.6
+375,3462,Neo Horizon (Discovery Bay),Points of private estates and buildings,Residents only,Islands,114.009683,22.307374,0.135,314.8
+376,5299,"Outside 43A, Cheung Po Village, Pat Heung (near Lamp-post V6613)",Recycling bins at public places,Everyone,Yuen Long,114.071846,22.417328,0.135,314.9
+377,2662,Cliffview Mansions,Points of private estates and buildings,Residents only,Central and Western,114.149762,22.279564,0.133,315.0
+378,271,RCP No. TP 92 at Ma Wo Village,Recycling bins at public places,Everyone,Tai Po,114.161089,22.442752,0.133,315.2
+379,7007,Tin Tsz Garden,Recycling bins at public places,Everyone,Yuen Long,114.008615,22.452228,0.133,315.3
+380,126,Long Ha RCP (YL-161) at Long Ha,Recycling bins at public places,Everyone,Yuen Long,114.05517,22.46877,0.132,315.4
+381,4879,Yung Shue O Village,Recycling bins at public places,Everyone,Tai Po,114.293146,22.425658,0.132,315.6
+382,3776,"High Cliff, 41D Stubbs Road, Wan Chai, Hong Kong",Points of private estates and buildings,Residents only,Wan Chai,114.184184,22.265176,0.132,315.7
+383,6147,"Man Tung Road Park,Lantau Island (near toilet)",Recycling bins at public places,Everyone,Islands,113.941025,22.292281,0.132,315.8
+384,2036,Seaview Garden,Points of private estates and buildings,Residents only,Tuen Mun,113.984833,22.377887,0.131,316.0
+385,4015,"The Reach, 11 Shap Pat Heung Road, Yuen Long Town Centre",Points of private estates and buildings,Residents only,Yuen Long,114.032686,22.437154,0.13,316.1
+386,563,"5 Cheung Fu Street, South Lantau Road, Lantau",Recycling bins at public places,Everyone,Islands,113.948764,22.235947,0.129,316.2
+387,4278,"Mount Nicholson, 8 Mount Nicholson Road, Mid-Levels East",Points of private estates and buildings,Residents only,Wan Chai,114.1799,22.26308,0.129,316.4
+388,67,Shui Chiu Lo Wai RCP (YL-22) at Shui Chiu Lo Wai,Recycling bins at public places,Everyone,Yuen Long,114.03164,22.42541,0.128,316.5
+389,6882,Tin Kwong Road Recreation Ground,Recycling bins at public places,Everyone,Kowloon City,114.184317,22.323464,0.127,316.6
+390,3371,"Hill Paramount, 18 Hin Tai Street, Tai Wai",Points of private estates and buildings,Residents only,Sha Tin,114.175919,22.361069,0.127,316.7
+391,2325,Aqua Blue,Points of private estates and buildings,Residents only,Tuen Mun,113.998873,22.363745,0.125,316.9
+392,2477,"Regency Park, 3 Wah King Hill Road, Kwai Chung",Points of private estates and buildings,Residents only,Kwai Tsing,114.138362,22.350954,0.125,317.0
+393,6356,Deep Water Bay Beach (Near Barbecue Site),Recycling bins at public places,Everyone,Southern,114.1882,22.24277,0.124,317.1
+394,6334,"Peak Road Garden, Peak Road",Recycling bins at public places,Everyone,Central and Western,114.149857,22.270989,0.124,317.2
+395,2097,Ocean Court,Points of private estates and buildings,Residents only,Southern,114.284647,22.318052,0.123,317.4
+396,101,Ngau Tam Mei West (near 500 wooden hut) RCP (YL-140) at Ngau Tam Mei West near 500 wooden hut,Recycling bins at public places,Everyone,Yuen Long,114.064494,22.473043,0.123,317.5
+397,2293,"Po Shan Mansion Block B, 10-12 Po Shan Road, Mid-Levels West",Points of private estates and buildings,Residents only,Central and Western,114.14091,22.279997,0.123,317.6
+398,392,Luk Mei Tsuen Refuse Collection Point (SK-81),Recycling bins at public places,Everyone,Sai Kung,114.2497,22.3574,0.122,317.7
+399,15,Pavement at side of Chung Uk Tsuen Refuse Collection Point (TM-33),Recycling bins at public places,Everyone,Tuen Mun,113.991925,22.428936,0.122,317.9
+400,628,"Pavement in front of 1 Cheung Sha Sheung Tsuen, South Lantau",Recycling bins at public places,Everyone,Islands,113.960628,22.23569,0.121,318.0
