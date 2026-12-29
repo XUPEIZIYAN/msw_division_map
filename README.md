@@ -64,4 +64,8 @@ Tables B.11 and B.12 are read from the manuscript. Values from Tables 1, B.9, B.
 - Year of completion of private buildings: Buildings Department
 - District limits: merged from the 2019 District Council constituency areas of the Electoral Affairs Commission, converted by github.com/hkdce/dcca-boundaries
 
+## Licence
+
+The code is available under the [MIT License](LICENSE). The results of this study are available under CC BY 4.0. The source data remain the property of the Government of the Hong Kong SAR and the other organisations named under "Sources" and follow their own terms. Details are in [`dataset/LICENSE.md`](dataset/LICENSE.md). MapLibre GL JS in `vendor/` keeps its own licence.
+
 Map lines delineate study areas and do not necessarily depict accepted national boundaries.
