@@ -34,7 +34,9 @@ Open `index.html` in a current desktop browser. Nothing needs to be installed an
 
 `<results_folder>` holds the building-level results of the study, which are not part of this repository. The script reads them without changing them. At the end it prints its results next to Table B.11, followed by the six neighbourhoods and the rows of Table B.12.
 
-The source files carry Chinese names because the original government data do. These names are kept in `source_lookup.json` and must match the files exactly.
+The source files carry Chinese names because the original government data do. These names are kept in `source_lookup.json` as Unicode escapes and must match the files exactly.
+
+After any change to `css/`, `js/` or `data/`, raise the version number after `?v=` in `index.html`. Browsers otherwise keep showing old copies.
 
 Tables B.11 and B.12 are read from the manuscript. Values from Tables 1, B.9, B.10, B.13 and B.14 and the notes on the six neighbourhoods are typed into `js/charts.js` and need to be updated by hand if the paper changes.
 

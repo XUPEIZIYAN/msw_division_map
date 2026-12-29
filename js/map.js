@@ -60,7 +60,7 @@
     map.on('error', e => { if (!/hkmapservice/.test((e.error && (e.error.url || e.error.message)) || '')) console.warn('map', e.error); });
     map.on('load', () => {
       map.setLight({ anchor: 'viewport', color: '#ffffff', intensity: .28, position: [1.2, 200, 25] });
-      map.addSource('base', { type: 'raster', tiles: [TILE + 'basemap/WGS84/{z}/{x}/{y}.png'], tileSize: 256, minzoom: 10, maxzoom: 20 }); map.addSource('lab', { type: 'raster', tiles: [TILE + 'label/hk/tc/WGS84/{z}/{x}/{y}.png'], tileSize: 256, minzoom: 10, maxzoom: 20 });
+      map.addSource('base', { type: 'raster', tiles: [TILE + 'basemap/WGS84/{z}/{x}/{y}.png'], tileSize: 256, minzoom: 10, maxzoom: 20 }); map.addSource('lab', { type: 'raster', tiles: [TILE + 'label/hk/en/WGS84/{z}/{x}/{y}.png'], tileSize: 256, minzoom: 10, maxzoom: 20 });
       map.addLayer({ id: 'base', type: 'raster', source: 'base', paint: { 'raster-saturation': -.8, 'raster-opacity': .7, 'raster-contrast': -.1 } }); map.addLayer({ id: 'lab', type: 'raster', source: 'lab', paint: { 'raster-opacity': .85 } });
       map.addLayer({ id: 'line', type: 'line', source: 'land', paint: { 'line-color': '#68736f', 'line-width': 1, 'line-opacity': .6 } }); map.addLayer({ id: 'lineSel', type: 'line', source: 'land', filter: ['==', ['get', 'c'], ''], paint: { 'line-color': '#16211f', 'line-width': 2 } });
       const fs = []; for (let i = 0; i < M.B.n; i++) if (M.B.pop[i]) fs.push({ type: 'Feature', id: i, properties: props(i), geometry: { type: 'Point', coordinates: [M.B.lng[i], M.B.la[i]] } });

@@ -3,7 +3,9 @@ window.MSW = window.MSW || {};
 (() => {
   'use strict';
   const M = window.MSW, bin = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
-  const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = () => { s.remove(); ok(); }; s.onerror = () => no(new Error('Could not read ' + src)); document.head.appendChild(s); });
+  /* The version in index.html is passed on to the data files, so browsers do not keep old copies */
+  const version = (document.currentScript.src.split('?')[1] || '');
+  const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src + (version && '?' + version); s.onload = () => { s.remove(); ok(); }; s.onerror = () => no(new Error('Could not read ' + src)); document.head.appendChild(s); });
   M.MATS = [['dry', 'Paper, plastics, metals', '#1c5cab'], ['food', 'Food waste', '#eb6834'], ['glass', 'Glass', '#00a888'], ['cloth', 'Clothes', '#7a5cd6'], ['elec', 'Electrical items', '#c99700']];
   M.matName = Object.fromEntries(M.MATS.map(m => [m[0], m[1]])); M.matLow = { dry: 'paper, plastics or metals', food: 'food waste', glass: 'glass', cloth: 'clothes', elec: 'electrical items' }; M.matBit = { dry: 1, food: 2, glass: 4, cloth: 8, elec: 16 };
   M.SHARE = { dry: .1035, food: .335, glass: .0184, cloth: .036, elec: .0132 };
