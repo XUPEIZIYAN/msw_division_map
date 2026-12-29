@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香港住户垃圾与回收可达性地图</title>
+<meta name="description" content="148,786 栋住宅楼的住户垃圾量、到回收点的步行时间和加点方案，按论文结果绘制。">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="brand"><h1 class="wordmark">循环街区</h1><p class="tagline">香港住户垃圾与回收可达性</p></div>
+    <div class="segctl" role="group" aria-label="页面">
+      <button type="button" data-view="map" aria-pressed="true">地图</button>
+      <button type="button" data-view="charts" aria-pressed="false">图表与结论</button>
+    </div>
+    <dl class="kpis" id="kpis" aria-label="当前范围的指标"></dl>
+    <button class="btn" id="btnMethod" type="button">数据说明</button>
+  </header>
+
+  <nav class="layers" aria-label="地图图层">
+    <h2>范围</h2>
+    <label class="fld">区<select id="selDc"></select></label>
+    <label class="fld">片区<select id="selHma"></select></label>
+    <label class="fld">论文案例<select id="selCase"></select></label>
+    <label class="fld">找楼栋<input id="q" type="search" placeholder="楼名或屋苑（繁体）" autocomplete="off"></label>
+    <div id="hits" class="hits"></div>
+    <h2>颜色表示</h2><div id="metrics"></div>
+    <div id="matBox"><h2>回收物</h2><div id="mats"></div></div>
+    <h2>房屋类别</h2><div id="groups"></div>
+    <h2>叠加</h2>
+    <label class="check"><input type="checkbox" id="ovPts">回收点</label>
+    <label class="check"><input type="checkbox" id="ovLine" checked>区界</label>
+    <label class="fld">底图<select id="selBase"><option value="basemap">地形图</option><option value="imagery">卫星影像</option><option value="none">无</option></select></label>
+  </nav>
+
+  <section class="map" id="mapBox" aria-label="地图">
+    <div id="map"></div>
+    <div class="viewctl">
+      <div class="segctl" id="persp" role="group" aria-label="视角"><button type="button" data-p="2d">平面</button><button type="button" data-p="iso">2.5D</button><button type="button" data-p="3d">三维</button></div>
+      <div class="segctl" id="shape" role="group" aria-label="立体内容"><button type="button" data-s="bld">楼栋</button><button type="button" data-s="hex">缺口柱</button></div>
+      <button type="button" class="btn small" id="btnOrbit" aria-pressed="false">环绕</button>
+      <button type="button" class="btn small" id="btnHome">全港</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="tip" id="tip"></div>
+    <a class="lands" href="https://portal.csdi.gov.hk/csdi-webpage/doc/TNC" target="_blank" rel="noopener"><img id="lands" alt="地政总署标志" src="https://api.hkmapservice.gov.hk/mapapi/landsdlogo.jpg" width="24" height="24"><span>地图由地政总署提供</span></a>
+    <div class="loading" id="loading"><b>正在读取 148,786 栋楼</b><span id="loadTxt">数据约 17 MB</span></div>
+  </section>
+
+  <aside class="side">
+    <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="area">概览</button><button class="tab" role="tab" data-tab="bld">楼栋</button><button class="tab" role="tab" data-tab="plan">加点方案</button></div>
+    <div class="panel" id="p-area" role="tabpanel"></div><div class="panel" id="p-bld" role="tabpanel"></div><div class="panel" id="p-plan" role="tabpanel"></div>
+  </aside>
+
+  <main class="charts" id="charts"></main>
+</div>
+<dialog id="dlg"><div class="dlg-head"><h2>数据与口径</h2><button class="btn small" id="dlgX" type="button">关闭</button></div><div class="dlg-body">
+<h3>数据从哪里来</h3><p>楼栋轮廓、高度、2021 年人口、住户垃圾量和到回收点的步行时间，来自论文的楼栋级结果。回收点用环保署 2025 年 9 月的名单。人口和垃圾是 2021 年的，回收点是 2025 年的，所以结果说明的是现在的网络能服务多少 2021 年的需求。</p>
+<h3>步行时间</h3><p>从平均楼层的家门算到最近一个可用的回收点，单程，包括等升降机或走楼梯，以及三维行人路网上的步行。只限住户的点只算给所属屋苑。每周只开一两次的流动点不计入。</p>
+<h3>垃圾量是估算</h3><p>香港没有逐栋称重。每栋楼的数字由分区总量扣除非住户部分，再按人口和房屋类型分配得出。各楼的成分比例相同，单栋数字只宜用来比较大小。</p>
+<h3>立体图</h3><p>建筑按真实轮廓和高度拉起，全部从同一平面起算，没有画地形和商业基座的高差。“2.5D”用近似平行投影，远近楼栋大小一致，便于比较；“三维”用透视。</p>
+<h3>加点方案</h3><p>候选是 2,735 个公众点和 2,716 个只限住户的点，不含店铺、商场、写字楼和车站里的点。次序按论文 3.4 节的规则重新计算，25 到 400 个点的各档结果与论文表 B.11 相差不超过 0.2 吨/日。图表页的数字直接取自论文。</p>
+<h3>房屋类别</h3><p>公共租住屋邨按普查楼宇组群名称识别。这里重分得到约 197 万人，论文为 196 万人，其他公营房屋相应少约 1 万人。</p>
+<h3>底图与边界</h3><p>底图来自地政总署地图服务，需要联网。断网时只显示区界，由 2019 年区议会选区边界合并而成，包括海面，不是海岸线。地图界线只用来标示研究范围。</p>
+</div></dialog>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="js/data.js"></script>
+<script src="js/viz.js"></script>
+<script src="js/map.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
